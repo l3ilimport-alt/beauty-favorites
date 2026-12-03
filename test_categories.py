@@ -76,8 +76,67 @@ class TreeTest(Base):
 
     def test_sub_filter_wired(self):
         # הקוד שמסנן לפי תת-קטגוריה — בלעדיו הצ'יפים נצבעים ולא מסננים.
-        self.assertTrue("curSub!=='__all__'&&g.cs!==curSub" in HTML.replace(' ', ''),
+        # 03/12: דרך inShelf — מדף ראשי או מדף נוסף
+        self.assertTrue("curSub!=='__all__'&&!inShelf(g,curSub)" in HTML.replace(' ', ''),
                         'הסינון לפי תת-קטגוריה לא מחובר')
+
+    # ---------- 🗂️ 03/12/2026 — מדף נוסף + קבוצה מפוצלת ----------
+    def groups(self):
+        import json
+        i = HTML.index('const GROUPS = ') + len('const GROUPS = ')
+        return json.JSONDecoder().raw_decode(HTML[i:])[0]
+
+    def test_no_split_shade_groups(self):
+        """🔴 קבוצת גוונים שהגוונים שלה רשומים במסד במדפים שונים — חוסם פרסום.
+
+        בדף יש לקבוצה cs אחד (הרוב), ולכן הפיצול בלתי נראה והמוצר קופץ בין מדפים מבנייה לבנייה
+        (POWmade 02/12, אי.אל.אף טיפות ברונזינג 03/12). התיקון: לאחד את category_slug (ואת המדף הנוסף)
+        לכל הגוונים במסד. תת-סוג שונה — אזהרה בבנייה בלבד."""
+        bad = []
+        for g in self.groups():
+            for lab, vals in (g.get('_sp') or {}).items():
+                parts = ' | '.join(f"{k or '(ריק)'}: {' '.join(v)}" for k, v in vals.items())
+                bad.append(f"{g['name_he']} — {'מדף ראשי' if lab == 'main' else 'מדף נוסף'}: {parts}")
+        self.assertFalse(bad, 'קבוצות גוונים מפוצלות בין מדפים (לאחד במסד):\n  ' + '\n  '.join(bad))
+
+    def test_extra_shelf_valid(self):
+        slugs = {sb['s'] for t in self.tree() for sb in t['subs']}
+        for g in self.groups():
+            if g.get('cx'):
+                self.assertNotEqual(g['cx'], g.get('cs'), f"{g['name_he']}: מדף נוסף זהה לראשי")
+                self.assertIn(g['cx'], slugs, f"{g['name_he']}: מדף נוסף {g['cx']} לא בעץ")
+
+    def test_extra_shelf_wired(self):
+        """המוצר מופיע ונספר בשני המדפים, ופעם אחת ב"כל המוצרים" — נבדק בהרצה של הפונקציות עצמן."""
+        import json, shutil, subprocess
+        flat = HTML.replace(' ', '')
+        for needle, why in (("functioninShelf(g,s){returng.cs===s||(!!g.cx&&g.cx===s);}", 'inShelf'),
+                            ("if(!inMainOf(g,curCat))returnfalse;", 'סינון הקבוצה דרך inMainOf'),
+                            ("drawerCount(g=>inShelf(g,sb.s))", 'ספירת תת-קטגוריה במגירה'),
+                            ("drawerCount(g=>inMainOf(g,curCat))", 'ספירת "הכול בקבוצה" במגירה'),
+                            ("if(g.cx)by[g.cx]=", '"נמצא ב:" סופר גם את המדף הנוסף')):
+            self.assertIn(needle, flat, f'לא מחובר: {why}')
+        node = shutil.which('node')
+        self.assertTrue(node, 'אין node — הבדיקה לא יכולה לרוץ (דילוג היה עובר את שער הפרסום בשקט)')
+        # 🔴 (ביקורת אבטחה 03/12): הקוד נגזר מהדף, ותיאורי מוצרים מהמסד נצרבים בדף *לפני* הקוד. תיאור שמכיל
+        #    את שמות הפונקציות היה הופך לקוד שרץ על מחשב הפרסום. לכן: כל שם בדיוק פעם אחת, החיפוש אחרי נתוני
+        #    המוצרים, והקטע הגזור קצר ונקי — אחרת נכשלים לפני שנוד רץ.
+        for m in ('function gMain(g)', 'function inShelf(g,s)', 'function inMainOf(g,m)'):
+            self.assertEqual(HTML.count(m), 1, f'{m} מופיע {HTML.count(m)} פעמים בדף — נתונים בדף? לא מריצים')
+        start = HTML.rindex('const GROUPS = ')
+        i = HTML.index('function gMain(g)'); j = HTML.index('function inShelf(g,s)'); j = HTML.index('\n', j)
+        self.assertTrue(start < i < j, 'סדר הפונקציות בדף לא צפוי — לא מריצים')
+        fns = HTML[i:j]
+        self.assertLess(len(fns), 800, 'הקטע הגזור ארוך מהצפוי — לא מריצים')
+        self.assertTrue(re.fullmatch(r"[\s\S]*", fns) and not re.search(r"require|process|import|eval|Function\(|`", fns),
+                        'הקטע הגזור מכיל קוד לא צפוי — לא מריצים')
+        js = ("const CT_MAIN={'lips-tint':'lips','face-blush':'cheeks'};" + fns +
+              "const G=[{cs:'lips-tint',cx:'face-blush'},{cs:'lips-tint'},{cs:'face-blush'}];"
+              "const r={lipsTint:G.filter(g=>inShelf(g,'lips-tint')).length,blush:G.filter(g=>inShelf(g,'face-blush')).length,"
+              "cheeks:G.filter(g=>inMainOf(g,'cheeks')).length,all:G.length,main:gMain(G[0])};console.log(JSON.stringify(r));")
+        out = json.loads(subprocess.run([node, '-e', js], capture_output=True, text=True, check=True).stdout)
+        self.assertEqual(out, {'lipsTint': 2, 'blush': 2, 'cheeks': 2, 'all': 3, 'main': 'lips'},
+                         'טינט עם מדף נוסף: צריך להופיע בשני המדפים, פעם אחת בכל המוצרים, וצבע לפי הראשי')
 
     def test_deep_link_wired(self):
         """קישור עמוק #c=<קבוצה>&s=<תת> — נקרא בטעינה ונכתב בכל ניווט."""
@@ -298,7 +357,7 @@ class TreeTest(Base):
         self.assertTrue('g.brand===b&&inCatScope(g)&&inStock(g)' in flat, 'brandsInStock לא מסונן לקטגוריה')
         self.assertTrue('g.brand===b&&inCatScope(g)&&' in flat, 'brandCount לא מסונן לקטגוריה')
         # ותת-הקטגוריה נלקחת בחשבון, לא רק הקבוצה
-        self.assertTrue("returncurSub==='__all__'||g.cs===curSub;" in flat, 'inCatScope מתעלם מתת-הקטגוריה')
+        self.assertTrue("returncurSub==='__all__'||inShelf(g,curSub);" in flat, 'inCatScope מתעלם מתת-הקטגוריה')
 
     def test_product_modal_uses_brand_tone(self):
         """🌹 מסך המוצר, הטפסים והתקנון בשפה הצבעונית — לא בשחור."""

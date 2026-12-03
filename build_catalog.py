@@ -120,6 +120,9 @@ SITE_URL = "https://beautyfavorites.co.il"
 #    עם {} / [] / מחירי קובץ הידע, והדף שיצא נראה תקין — בלי עץ, בלי סינון, ובמחירים ישנים.
 #    בלי רשת אפשר לבנות רק תצוגה מקדימה: --offline-preview, ורק עם --out (לא לתיקיית catalog/).
 OFFLINE_PREVIEW = "--offline-preview" in sys.argv
+# 🗂️ 03/12/2026 — קבוצות גוונים מפוצלות (נאסף בבנייה, מודפס בסוף; השער עצמו — test_categories.py)
+SPLIT_GROUPS = []      # מדף ראשי / נוסף שונה בין הגוונים — חוסם פרסום
+SPLIT_SUBTYPES = []    # תת-סוג שונה — אזהרה בלבד (ייתכן פיצול לגיטימי)
 def _db_fail(what, e, fallback):
     if OFFLINE_PREVIEW:
         print(f"⚠️  {what} לא נשלף ({e}) — --offline-preview: ממשיכים בלי (לתצוגה מקדימה בלבד!)")
@@ -138,14 +141,20 @@ def fetch_db_content():
         # לא הורצה) — 400 מהשרת. **לא** נופלים לבנייה בלי מסד: מנסים שוב בלי attrs.
         cols = "barcode,name_he,description,brand,category,main_category,category_slug,sub_type,is_set,stocked_ever"
         with_attrs = True
+        # 🗂️ 03/12/2026 — מדף נוסף למוצר דו-שימושי. לפני שהמיגרציה רצה — 400; ממשיכים בלי (כמו attrs).
+        with_extra = True
         while True:
             req = urllib.request.Request(
-                f"{url}/rest/v1/catalog_content?select={cols}{',attrs' if with_attrs else ''}"
+                f"{url}/rest/v1/catalog_content?select={cols}{',attrs' if with_attrs else ''}{',category_slug_extra' if with_extra else ''}"
                 f"&limit=1000&offset={offset}",
                 headers={"apikey": key, "Authorization": "Bearer " + key})
             try:
                 page = json.load(urllib.request.urlopen(req, timeout=30))
             except urllib.error.HTTPError as e:
+                if with_extra and e.code == 400 and offset == 0:
+                    print("ℹ️  אין עדיין עמודת מדף נוסף במסד — בונה בלי")
+                    with_extra = False
+                    continue
                 if with_attrs and e.code == 400 and offset == 0:
                     print("ℹ️  אין עדיין עמודת attrs במסד — בונה בלי תכונות סינון")
                     with_attrs = False
@@ -324,6 +333,7 @@ def overlay_db_content(p, db_row):
     # לקבצי הידע אין את השדות האלה בכלל, ולכן אין מה לדרוס ואין התנגשות.
     if val("category_slug"): p["_cslug"] = val("category_slug")
     if val("sub_type"):      p["_stype"] = val("sub_type")
+    if val("category_slug_extra"): p["_cslugx"] = val("category_slug_extra")   # 🗂️ 03/12 מדף נוסף
     if db_row.get("is_set"): p["_isset"] = True
     if isinstance(db_row.get("attrs"), dict): p["_attrs"] = db_row["attrs"]
     if db_row.get("_live_price"):        # המחיר החי גובר על המחיר שבקובץ הידע
@@ -754,8 +764,9 @@ const HAS_TREE=CATTREE.length>0;
 function catMatch(g,c){   // c: '' · 'm:<קבוצה>' · '<slug>' · (ללא עץ) סוג ישן
   if(!c)return true;
   if(!HAS_TREE)return g.type===c;
-  if(c.indexOf('m:')===0)return CT_MAIN[g.cs||'']===c.slice(2);
-  return g.cs===c;
+  // 🗂️ 03/12 — מדף נוסף (cx): המוצר שייך גם לו
+  if(c.indexOf('m:')===0)return CT_MAIN[g.cs||'']===c.slice(2)||(!!g.cx&&CT_MAIN[g.cx]===c.slice(2));
+  return g.cs===c||(!!g.cx&&g.cx===c);
 }
 const LINK = readLinkParams();
 
@@ -863,7 +874,7 @@ function buildNav(){   // בוררי מותג/קטגוריה — רק מה שי�
   GROUPS.forEach(function(g){
     if(LINK.brands.length&&LINK.brands.indexOf(g.brand)<0)return;
     if(!g.variants.some(function(v){return !(SB&&STOCK_READY&&isSold(v));}))return;
-    bset[g.brand]=1; if(g.type)cset[g.type]=1; if(g.cs)cset['s:'+g.cs]=1;
+    bset[g.brand]=1; if(g.type)cset[g.type]=1; if(g.cs)cset['s:'+g.cs]=1; if(g.cx)cset['s:'+g.cx]=1;
   });
   var fill=function(sel,vals,all){var cur=sel.value;sel.innerHTML='<option value="">'+esc(all)+'</option>'+vals.map(function(x){return '<option value="'+aesc(x)+'">'+esc(x)+'</option>';}).join('');if(vals.indexOf(cur)>=0)sel.value=cur;};
   fill(bs,Object.keys(bset).sort(function(a,b){return a.localeCompare(b,'he');}),LINK.brands.length?'כל המותגים בקישור':'כל המותגים');
@@ -1089,6 +1100,7 @@ def main():
             "badges": badges,
             "color": _safe_color(p.get("shade_hex")) or shade_color(p.get("shade") or "", is_complexion(p)),
             "cslug": p.get("_cslug") or "",
+            "cslugx": p.get("_cslugx") or "",
             "stype": p.get("_stype") or "",
             "isset": bool(p.get("_isset")),
             "attrs": p.get("_attrs") or {},
@@ -1199,9 +1211,35 @@ def main():
                     out.setdefault(k, set()).update(v for v in vals if isinstance(v, str) and v)
         return {k: sorted(v) for k, v in out.items() if v}
 
+    # 🗂️ 03/12/2026 — מדף נוסף (cx) וקבוצה מפוצלת (_sp).
+    #   cx: המדף הנוסף של הקבוצה — רק אם שונה מהמדף הראשי.
+    #   _sp: גוונים של אותה קבוצה עם יותר ממדף ראשי אחד (או יותר ממדף נוסף אחד) במסד. בדף הבנוי יש לקבוצה
+    #        cs אחד (הרוב), ולכן הפיצול היה בלתי נראה והמוצר קפץ בין מדפים מבנייה לבנייה (POWmade 02/12,
+    #        אי.אל.אף טיפות ברונזינג 03/12). test_categories.py נכשל על כל _sp ומונה את הברקודים.
+    def _with_shelves(g, members):
+        cx = _majority(members, "cslugx")
+        if cx and cx != g["cs"]:
+            g["cx"] = cx
+        sp = {}
+        for key, lab in (("cslug", "main"), ("cslugx", "extra")):
+            vals = {}
+            for m in members:
+                vals.setdefault(m.get(key) or "", []).append(m.get("barcode") or "")
+            if len(vals) > 1:
+                sp[lab] = vals
+        if sp:
+            g["_sp"] = sp
+            SPLIT_GROUPS.append((g["name_he"], sp))
+        st = {}
+        for m in members:
+            st.setdefault(m.get("stype") or "", []).append(m.get("barcode") or "")
+        if len(st) > 1:
+            SPLIT_SUBTYPES.append((g["name_he"], st))
+        return g
+
     def make_group(members, base_he):
         members = sorted(members, key=lambda m: (m["shade"] or m["name_he"]))
-        return {"gid": "g" + str(len(groups)), "name_he": base_he,
+        return _with_shelves({"gid": "g" + str(len(groups)), "name_he": base_he,
                 "name_en": _strip_trailing_shade(members[0]["name_en"]),
                 "brand": members[0]["brand"], "type": members[0]["type"],
                 "ben": _brand_en(members[0]["brand"], _strip_trailing_shade(members[0]["name_en"])),
@@ -1211,7 +1249,7 @@ def main():
                 "sts": sorted({m.get("stype") for m in members if m.get("stype")}),
                 # 23/10 (קודקס סבב 2): לכל גוון השם האנגלי שלו — שם הקבוצה נגזר מהגוון הראשון ונשאר עם
                 # שם הגוון (52 קבוצות; Cedar הציג "Beech 6"). הכרטיס והחלון מציגים את שם הגוון הנבחר.
-                "variants": [dict(variant(m), en=m["name_en"]) if m["name_en"] else variant(m) for m in members]}
+                "variants": [dict(variant(m), en=m["name_en"]) if m["name_en"] else variant(m) for m in members]}, members)
 
     for k, members in buckets.items():
         if len(members) >= 2:
@@ -1226,6 +1264,7 @@ def main():
                        "set": bool(p.get("isset")),
                        "at": _attrs_union([p]),
                        "sts": [p["stype"]] if p.get("stype") else [],
+                       **({"cx": p["cslugx"]} if p.get("cslugx") and p.get("cslugx") != p.get("cslug") else {}),
                        "variants": [variant(p)]})
 
     # keep a stable, brand-grouped order
@@ -1325,6 +1364,18 @@ def main():
     nprod = sum(len(g["variants"]) for g in groups)
     nimg = sum(len(v["imgs"]) for g in groups for v in g["variants"])
     print(f"✅ index.html: {len(groups)} כרטיסים ({nprod} מוצרים, {nimg} תמונות)")
+    ncx = sum(1 for g in groups if g.get("cx"))
+    if ncx:
+        print(f"🗂️ מדף נוסף: {ncx} כרטיסים מופיעים בשני מדפים")
+    for name, sp in SPLIT_GROUPS:
+        print(f"🔴 קבוצה מפוצלת (יחסום פרסום): {name}")
+        for lab, vals in sp.items():
+            for slug, bcs in vals.items():
+                print(f"     {'מדף ראשי' if lab == 'main' else 'מדף נוסף'} {slug or '(ריק)'}: {' '.join(bcs)}")
+    if SPLIT_SUBTYPES:
+        print(f"⚠️  {len(SPLIT_SUBTYPES)} קבוצות עם תת-סוג שונה בין הגוונים (אזהרה בלבד):")
+        for name, st in SPLIT_SUBTYPES:
+            print(f"     {name}: " + " · ".join(f"{k or '(ריק)'} ×{len(v)}" for k, v in st.items()))
     print(f"   קבוצות-גוונים (>1 גוון): {len(multi)}")
     for g in sorted(multi, key=lambda g: -len(g["variants"]))[:8]:
         print(f"     · {g['name_he'][:42]} ({g['brand']}) — {len(g['variants'])} גוונים")
@@ -2689,6 +2740,10 @@ const CT_BY={},CT_MAIN={},CT_SUB={};
 for(const _g of CATTREE){CT_BY[_g.m]=_g;for(const _s of _g.subs){CT_MAIN[_s.s]=_g.m;CT_SUB[_s.s]=_s;}}
 const HAS_TREE=CATTREE.length>0;
 function gMain(g){return CT_MAIN[g.cs||'']||'';}
+// 🗂️ 03/12/2026 — מדף נוסף למוצר דו-שימושי (g.cx). המוצר מופיע ונספר בשני המדפים ובשתי הקבוצות שלהם,
+//    ופעם אחת ב"כל המוצרים" ובחיפוש (שם אין סינון מדף). gMain נשאר הראשי — לצבע הכרטיס.
+function inMainOf(g,m){return gMain(g)===m||(!!g.cx&&CT_MAIN[g.cx]===m);}
+function inShelf(g,s){return g.cs===s||(!!g.cx&&g.cx===s);}
 // 🔁 השכבה הישנה נשארת כנפילה לאחור: אם העץ לא נשלף בבנייה (אין רשת),
 //    הניווט חוזר לקטגוריות השטוחות ושום דבר לא נעלם מהאתר.
 const CATS=['איפור','טיפוח','שיער','בושם','מארזים','ציפורניים','אביזרים','ציוד'].filter(t=>GROUPS.some(g=>g.type===t));
@@ -2701,8 +2756,8 @@ function isHot(g){return g.variants.some(v=>HOT_SKUS.has(nbc(v.barcode)));}
 function catsInStock(){
   if(HAS_TREE){
     const keys=CATTREE.map(x=>x.m);
-    if(!STOCK_READY)return keys.filter(m=>GROUPS.some(g=>gMain(g)===m));
-    return keys.filter(m=>GROUPS.some(g=>gMain(g)===m&&g.variants.some(inDB)));
+    if(!STOCK_READY)return keys.filter(m=>GROUPS.some(g=>inMainOf(g,m)));
+    return keys.filter(m=>GROUPS.some(g=>inMainOf(g,m)&&g.variants.some(inDB)));
   }
   if(!STOCK_READY)return CATS;
   return CATS.filter(c=>GROUPS.some(g=>g.type===c&&g.variants.some(inDB)));
@@ -2711,7 +2766,7 @@ function catsInStock(){
 // לא תיכנס למסך ריק. מאז שהוסרו המספרים זה הדבר היחיד שמונע את זה.
 function subsInStock(m){
   const g=CT_BY[m];if(!g)return [];
-  return g.subs.filter(sb=>GROUPS.some(x=>x.cs===sb.s&&(!STOCK_READY||x.variants.some(inDB))));
+  return g.subs.filter(sb=>GROUPS.some(x=>inShelf(x,sb.s)&&(!STOCK_READY||x.variants.some(inDB))));
 }
 const BRANDS=(()=>{const c={};GROUPS.forEach(g=>c[g.brand]=(c[g.brand]||0)+1);
   return Object.keys(c).sort((a,b)=>a==='אחר'?1:b==='אחר'?-1:c[b]-c[a]);})();
@@ -2720,8 +2775,8 @@ function inCatScope(g){
   if(curCat==='__hot__')return isHot(g);
   if(curCat==='__all__')return true;
   if(HAS_TREE&&CT_BY[curCat]){
-    if(gMain(g)!==curCat)return false;
-    return curSub==='__all__'||g.cs===curSub;
+    if(!inMainOf(g,curCat))return false;
+    return curSub==='__all__'||inShelf(g,curSub);
   }
   return g.type===curCat;
 }
@@ -2855,7 +2910,7 @@ function buildCatHead(){
 function foundInHtml(){
   if(!HAS_TREE||!VIS||!VIS.length)return '';
   const by={};
-  for(const g of VIS){if(g.cs)by[g.cs]=(by[g.cs]||0)+1;}
+  for(const g of VIS){if(g.cs)by[g.cs]=(by[g.cs]||0)+1;if(g.cx)by[g.cx]=(by[g.cx]||0)+1;}
   const top=Object.keys(by).sort((a,b)=>by[b]-by[a]).slice(0,3);
   if(!top.length)return '';
   return '<div class="found">'+esc(t('found_in'))+' '
@@ -3279,7 +3334,7 @@ function renderDrawer(){
     const hasHot=GROUPS.some(g=>isHot(g)&&(!STOCK_READY||g.variants.some(inDB)));
     let inner=dopt('radio',curCat==='__all__',t('all'),drawerCount(()=>true),'data-cat="__all__"');
     if(hasHot)inner+=dopt('radio',curCat==='__hot__',t('cat_hot'),drawerCount(g=>isHot(g)),'data-cat="__hot__"');
-    for(const m of cats)inner+=dopt('radio',curCat===m,catLabel(m),drawerCount(g=>HAS_TREE&&CT_BY[m]?gMain(g)===m:g.type===m),'data-cat="'+aesc(esc(m))+'"');
+    for(const m of cats)inner+=dopt('radio',curCat===m,catLabel(m),drawerCount(g=>HAS_TREE&&CT_BY[m]?inMainOf(g,m):g.type===m),'data-cat="'+aesc(esc(m))+'"');
     h+=dsec('cat',t('af_cat'),curCat!=='__all__'?(curCat==='__hot__'?t('cat_hot'):catLabel(curCat)):'',inner,true);
   }
   // מיון — בתוך המגירה (במקום הבורר הנפרד)
@@ -3292,9 +3347,9 @@ function renderDrawer(){
   if(HAS_TREE&&CT_BY[curCat]){
     const subs=subsInStock(curCat);
     if(subs.length){
-      const all=drawerCount(g=>gMain(g)===curCat);
+      const all=drawerCount(g=>inMainOf(g,curCat));
       let inner=dopt('radio',curSub==='__all__',t('all'),all,'data-sub="__all__"');
-      for(const sb of subs)inner+=dopt('radio',curSub===sb.s,(LANG==='ar'&&sb.ar)?sb.ar:sb.he,drawerCount(g=>g.cs===sb.s),'data-sub="'+aesc(esc(sb.s))+'"');
+      for(const sb of subs)inner+=dopt('radio',curSub===sb.s,(LANG==='ar'&&sb.ar)?sb.ar:sb.he,drawerCount(g=>inShelf(g,sb.s)),'data-sub="'+aesc(esc(sb.s))+'"');
       h+=dsec('sub',t('fd_sub'),curSub!=='__all__'?catLabel(curSub):'',inner,true);
     }
   }
@@ -3488,8 +3543,8 @@ function visible(){
     else if(curCat!=='__all__'){
       // 🗂️ בעץ הסינון הוא על הקבוצה; `curSub` מצמצם לתת-קטגוריה.
       if(HAS_TREE&&CT_BY[curCat]){
-        if(gMain(g)!==curCat)return false;
-        if(curSub!=='__all__'&&g.cs!==curSub)return false;
+        if(!inMainOf(g,curCat))return false;
+        if(curSub!=='__all__'&&!inShelf(g,curSub))return false;
       } else if(g.type!==curCat)return false;
     }
     if(BSEL.size&&!BSEL.has(g.brand))return false;
