@@ -7,7 +7,7 @@
   description (חדש מנצח) · brand · category · main_category · name_he (רק לכרטיס דק, או עם --force-names)
   · name_en (רק אם ריק, או עם --force-text) · image_url (רק אם ריק, או עם --force-images / --force-text)
   · category_slug + sub_type (עץ הקטגוריות — **רק כשריק במסד**, ללא דגל דריסה; מ-19/10)
-  · attrs (תכונות הסינון — רק כשריקות במסד; רק מפתחות/ערכים מ-ATTR_ALLOWED; מ-19/10)
+  · attrs (תכונות הסינון — רק כשריקות במסד, או עם --force-attrs מ-29/12; רק מפתחות/ערכים מ-ATTR_ALLOWED; מ-19/10)
 לעולם לא נוגע ב: מחירים, מלאי, sku, active.
 
 🔴 תוקן 09/09/2026 — הקטגוריה הראשית נדרסה בכל סנכרון (ראה fetch_existing_main).
@@ -21,6 +21,7 @@
   python3 catalog/sync_content_to_db.py --force-text 0123...   # דריסת כל שדות הטקסט המוגנים (name_he, name_en, image_url) — נרשם ביומן
   python3 catalog/sync_content_to_db.py --force-category 0123... # דריסת category_slug + sub_type מהכרטיס (תיקון מהקופסה) — 22/10
   python3 catalog/sync_content_to_db.py --photo-done 0123...     # צולם — needs_photo=false גם כשהוחלפה תמונה קיימת — 22/10
+  python3 catalog/sync_content_to_db.py --force-attrs 0123...    # דריסת attrs מהכרטיס (איחוד משפחות גוונים) — 29/12; כרטיס בלי attrs לא מוחק
   (תמונה ראשונה למוצר בלי תמונה מאפסת את needs_photo לבד, בלי דגל)
   (אפשר את שני הדגלים יחד; כל דגל חל על הברקודים שאחריו עד הדגל הבא)
 
@@ -250,7 +251,7 @@ def main():
     # דגלים: כל דגל חל על הברקודים שאחריו עד הדגל הבא; ברקודים לפני כל דגל = "רק אלה"
     groups, cur = {"": []}, ""
     for a in sys.argv[1:]:
-        if a in ("--force-names", "--force-images", "--force-text", "--force-category", "--photo-done"):
+        if a in ("--force-names", "--force-images", "--force-text", "--force-category", "--photo-done", "--force-attrs"):
             cur = a; groups.setdefault(cur, []); continue
         groups[cur].append(a)
     force = set(digits(a) for a in groups.get("--force-names", []))
@@ -258,9 +259,10 @@ def main():
     force_txt = set(digits(a) for a in groups.get("--force-text", []))
     force_cat = set(digits(a) for a in groups.get("--force-category", []))
     photo_done = set(digits(a) for a in groups.get("--photo-done", []))
+    force_attr = set(digits(a) for a in groups.get("--force-attrs", []))
     only = set(digits(a) for a in groups[""]) or None
-    if (force or force_img or force_txt or force_cat or photo_done) and not only:
-        only = force | force_img | force_txt | force_cat | photo_done
+    if (force or force_img or force_txt or force_cat or photo_done or force_attr) and not only:
+        only = force | force_img | force_txt | force_cat | photo_done | force_attr
     env = load_env()
     existing_main = fetch_existing_main(env)
     print(f"נקראו {len(existing_main)} קטגוריות קיימות מהמסד — הן לא יידרסו.")
@@ -268,10 +270,18 @@ def main():
     for r in rows:
         if r["barcode"] in force_cat and r.get("category_slug"):
             r["force_category"] = "1"
+        if r["barcode"] in force_attr and r.get("attrs"):       # 29/12 — רק כשבכרטיס יש תכונות; אחרת לא נוגעים
+            r["force_attrs"] = "1"
         if r["barcode"] in photo_done and r.get("image_url"):   # 'צולם' רק כשבכרטיס יש תמונה (גם במסד נבדק)
             r["photo_done"] = "1"
     if force_cat:
         print(f"🗂️ דריסת מקום בעץ ל-{sum(1 for r in rows if r.get('force_category'))} ברקודים (נרשם ביומן)")
+    if force_attr:
+        n_fa = sum(1 for r in rows if r.get('force_attrs'))
+        print(f"🎛️ דריסת תכונות סינון ל-{n_fa} ברקודים (נרשם ביומן)")
+        no_at = sorted(force_attr - {r['barcode'] for r in rows if r.get('force_attrs')})
+        if no_at:
+            print(f"   ⚠️ {len(no_at)} בלי attrs בכרטיס — לא נדרסו: {' '.join(no_at[:20])}")
     if photo_done:
         print(f"📷 סימון 'צולם' (needs_photo=false) ל-{sum(1 for r in rows if r.get('photo_done'))} ברקודים")
     if force_txt:
