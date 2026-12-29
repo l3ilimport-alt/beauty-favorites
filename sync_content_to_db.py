@@ -307,6 +307,19 @@ def main():
     n_tree = sum(1 for r in rows if r.get("category_slug") or r.get("sub_type"))
     if n_tree:
         print(f"🗂️ {n_tree} מוצרים נושאים מקום בעץ — ייכתב רק למי שעדיין ריק במסד")
+    if only:
+        # 🔢 29/12/2026 — אפס מוביל: כרטיס 027131969808 מול מסד 27131969808 נספר "לא קיים" ולא עודכן.
+        # רק בריצה עם ברקודים מפורשים, ורק כשיש במסד התאמה אחת ויחידה.
+        by_norm = {}
+        for b in existing_main:
+            by_norm.setdefault(b.lstrip("0"), []).append(b)
+        for r in rows:
+            hit = by_norm.get(r["barcode"].lstrip("0"), [])
+            if r["barcode"] not in existing_main and len(hit) == 1:
+                print(f"   🔢 אפס מוביל: כרטיס {r['barcode']} ← מסד {hit[0]}")
+                r["barcode"] = hit[0]
+                if existing_main[hit[0]]:
+                    r["main_category"] = ""      # יש ערך במסד — לא דורסים בניחוש מהשם
     print(f"דוחף תוכן ל-{len(rows)} מוצרים…")
     updated, missing = push(env, rows)
     print(f"✅ סונכרן: {updated} עודכנו · {missing} ברקודים לא קיימים במסד (תקין למוצרים שטרם נקלטו)")
