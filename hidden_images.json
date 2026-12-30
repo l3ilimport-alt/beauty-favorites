@@ -1,578 +1,585 @@
 {
- "_how": "רשימת תמונות שלא ייכנסו לאתר. מפתח = תיקיית הכרטיס ב-knowledge/, ערך = {קובץ: סיבה}. הקבצים לא נמחקים.",
- "_reviewed": "06/10/2026 — 1,869 תמונות נבדקו בעין בשני סבבים (409 מכרטיסים חדשים + 1,460 ריבועיות עם רקע לא אחיד). | 25/11/2026 — נוספו 9 תמונות גוון זר ב-4 כרטיסים (מחקר קודקס 24/11, אומת בניהול ובעין בצ'אט המחקר). | 25/11/2026 סבב ב — עוד 5 תמונות ב-4 כרטיסים (נמדד מרחק גוון מול תמונת ייחוס + בדיקה בעין). | 25/11/2026 סבב ג — פיקסי טונר רטינול: הוסתרו גדלים 250 ו-100, אחרי שטל אישרה 125. | 25/11/2026 — 2486 אסתי לאודר: הוסתרו שתי תמונות בגוון שכן. | 26/11/2026 — אנסטסיה Peach: הוסתרה תמונה של שלישייה אחרת, לפי הראיות שבכרטיס עצמו. | 29/12/2026 — בנפיט POWmade, אורבן דיקיי Luminizer, אנסטסיה Butterscotch: תמונות של מוצר או גוון אחר.",
- "2520-gucci-gucci-eternite-de-beaute-24h-wear-breathable-foundat": {
-  "99-hand.jpg": "ביד, בחנות — צילום של נמרוד"
- },
- "2521-made-by-mitchell-made-by-mitchell-xpresso-3-shades-eyeliner-bundle-3-": {
-  "01.jpg": "קופסה ביד",
-  "02.jpg": "קופסה פתוחה על משטח"
- },
- "2526-e-l-f-e-l-f-skin-mini-superclarify-gel-cleanser-with-niaci": {
-  "99-hand.jpg": "ביד"
- },
- "2135-tatcha-the-kissu-lip-mask-gold-leaf": {
-  "02.jpg": "ביד, על תיק",
-  "03.jpg": "בידיים",
-  "04.jpg": "מריחה על היד"
- },
- "2052-victorias-secret-vs-him-platinum-3pc-gift-set": {
-  "02.jpg": "צילום טלפון על רקע מבריק",
-  "03.jpg": "צילום טלפון",
-  "04.jpg": "צילום טלפון",
-  "05.jpg": "גב הקופסה"
- },
- "1984-the-ordinary-the-most-loved-set": {
-  "05.jpg": "על משטח בבית",
-  "04.jpg": "גבולי — צילום משווק על דלפק"
- },
- "513-morphe-m431-brush": {
-  "04.jpg": "ביד, על מגבת"
- },
- "1770-makeup-forever-blush-glow": {
-  "03.jpg": "על בד"
- },
- "2136-pixi-botanical-collagen-tonic-125ml": {
-  "04.jpg": "מדף בחנות"
- },
- "562-kryolan-setting-spray-300ml": {
-  "04.jpg": "בבית, ליד מקרר"
- },
- "1762-gucci-lip-511-madge-red": {
-  "05.jpg": "ביד"
- },
- "206-clarins-total-eye-lift": {
-  "04.jpg": "ביד",
-  "03.jpg": "גבולי — צילום משווק על אבן"
- },
- "1794-nars-luminizing-powder-ophelia": {
-  "02.jpg": "ביד, עם כיתוב של משווק"
- },
- "1590-pixi-by-petra-on-the-glow-blush-fleur-0-6oz": {
-  "03.jpg": "צילום טלפון של קופסה, לא תמונה מקצועית (29/12)."
- },
- "2370-kayali-oudgasm-cafe-oud-19-50": {
-  "03.jpg": "גבולי — צנצנת קפה, המוצר לא בתמונה"
- },
- "688-e-l-f-cosmetics-flawless-brightening-concealer": {
-  "03.jpg": "גוון אחר — Deep 50 W (מק\"ט 84629); המוצר שלנו בהיר. אומת 25/11 מול תמונת ייחוס לפי ברקוד 609332846203.",
-  "04.jpg": "גוון אחר — סווטץ' Deep 50 W. אומת 25/11.",
-  "06.jpg": "גוון אחר — עט Deep 50 W. אומת 25/11."
- },
- "854-e-l-f-soft-glam-satin-concealer-31-medium-neut": {
-  "05.jpg": "גוון אחר — 10 Fair Cool; הכרטיס הוא 31 Medium Neutral. אומת 25/11 מול תמונת ייחוס לפי ברקוד 609332851887.",
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"10 FAIR COOL\", בעוד הכרטיס הוא אי.אל.אף – קונסילר סאטן Soft Glam (גוון . נפתחה ואומתה בעין 03/12/2026 (F071)."
- },
- "496-milk-makeup-jelly-tint-splash": {
-  "02.jpg": "גוון אחר — Burst (ורוד פופי); הכרטיס הוא Splash (ברי). אומת 25/11 מול אתר מילק, הפרש 1.6 מול Burst ו-10+ מול כל גוון אחר.",
-  "03.jpg": "גוון אחר — Burst. אומת 25/11, הפרש 2.8 מול Burst."
- },
- "134-pixi-superglow-petaldew": {
-  "04.jpg": "גוון אחר — IcePearl, השם מודפס על התמונה; הכרטיס הוא PetalDew. אומת 25/11.",
-  "05.jpg": "גוון אחר — GildedGold, השם מודפס על התמונה. אומת 25/11.",
-  "06.jpg": "גוון אחר — NaturaLustre, השם מודפס על התמונה. אומת 25/11."
- },
- "1387-nars-radiant-creamy-concealer": {
-  "01.jpg": "גוון אחר — חום-כהה, הכרטיס הוא Crema Catalana. נמדד 25/11: מרחק גוון 64 מתמונת הייחוס, מול 10–11 ב-03/04/05.",
-  "02.jpg": "גוון אחר — צהבהב-ירקרק. נמדד 25/11: מרחק גוון 35 מתמונת הייחוס."
- },
- "1080-laura-mercier-real-flawless-weightless-perfect": {
-  "02.jpg": "גוון אחר — כהה בהרבה מ-2C1. נמדד 25/11: מרחק גוון 68, מול 1–2 ב-01/03/04."
- },
- "649-e-l-f-16hr-camo-concealer-medium-neutral-0-203": {
-  "06.jpg": "מוצר אחר — שפופרת עם מכסה שחור ונוזל זהוב. נמדד 25/11: מרחק גוון 66, מול 1–19 בשאר."
- },
- "2062-rare-beauty-by-selena-gomez-liquid-touch-weigh": {
-  "02.jpg": "גוון אחר — כהה וחום יותר מ-330N. נמדד 25/11: מרחק גוון 48 מתמונת הייחוס, מול 3.7 ב-01 ו-1.0 ב-03."
- },
- "1587-pixi-by-petra-skintreats-retinol-tonic-volumiz": {
-  "03.jpg": "גודל אחר — בקבוק 250 מ\"ל; המוצר שלנו 125 מ\"ל (אומת מול הקופסה בבדיקה בחנות, טל 25/11).",
-  "04.jpg": "גודל אחר — בקבוק 100 מ\"ל; המוצר שלנו 125 מ\"ל (אומת מול הקופסה, טל 25/11)."
- },
- "2486-estee-lauder-este-e-lauder-double-wear-stay-in-place-makeup-spf-1": {
-  "05.jpg": "גוון אחר — הטון קרוב ל-2W1 Dawn (הפרש 15.6) ורחוק מהכרטיס עצמו (26.6); 01 ו-02 מסכימות ביניהן. נבדק 25/11.",
-  "06.jpg": "גוון אחר — אותו טון כמו 05 (הפרש 14.1 מ-2W1 Dawn, 27.7 מהכרטיס). נבדק 25/11."
- },
- "92-magic-touch-blush-trio-peach": {
-  "06.jpg": "שלישייה אחרת — שלושת הפנים מג'נטה/ורוד בהיר, בלי מוב. לפי טבלת הסווטשים שבכרטיס עצמו (03) ולפי תיאור המוצר, Peach = Cool Pink / Carnation Pink / Mauve, וזה מה שמופיע ב-01 וב-04 (דוגמנית עם הפלטה, 'MODEL WEARS: PEACH'). נבדק 26/11."
- },
- "469-dior-addict-lip-maximizer-026-intense-mauve": {
-  "04.jpg": "אינה תמונת מוצר — סמל 'תמונה שבורה'. אומת בעין 03/12/2026 (F081)."
- },
- "471-dior-addict-lip-maximizer-037-intense-rose": {
-  "04.jpg": "אינה תמונת מוצר — סמל 'תמונה שבורה'. אומת בעין 03/12/2026 (F082)."
- },
- "1094-laura-mercier-loose-setting-powder-translucent": {
-  "06.jpg": "אינה תמונת מוצר — מציין מקום של Sears, 'No image available'. אומת בעין 03/12/2026 (F150)."
- },
- "495-got2b-glued-glue": {
-  "03.png": "גודל אחר — על השפופרת 'NET WT. 6 OZ (170 g)'; הנמכר 35 גרם. אומת בעין 03/12/2026 (F077).",
-  "04.jpg": "גודל אחר — על השפופרת 'NET WT 6 OZ (170 g)'; הנמכר 35 גרם. אומת בעין 03/12/2026 (F077)."
- },
- "394-rare-soft-pinch-liquid-blush-grateful": {
-  "02.jpg": "גודל אחר — על האריזה '0.11 fl. oz. / 3.2 mL'; הנמכר 7.5 מ\"ל. אומת בעין 03/12/2026 (F165)."
- },
- "1608-rare-beauty-by-selena-gomez-soft-pinch-dewy-li": {
-  "02.jpg": "גודל אחר — על האריזה '0.11 fl. oz. / 3.2 mL'; הנמכר 7.5 מ\"ל. אומת בעין 03/12/2026 (F166)."
- },
- "1993-victoria-s-secret-angel-stories-new-york-perfume": {
-  "03.jpg": "האריזה המצולמת נושאת ברקוד 0667559277798 — אינו הברקוד שאנחנו מוכרים (198765087869). אומת בעין מהתמונה עצמה 03/12/2026 (F136)."
- },
- "1582-pixi-skintreats-antioxidant-tonic-protective-r": {
-  "03.png": "גודל אחר — על הבקבוק '3.4 fl.oz / 100 ml'; הנמכר 125 מ\"ל. אומת בעין 03/12/2026 (F157).",
-  "04.jpg": "גודל אחר — על הבקבוק '3.4 fl.oz / 100 ml'; הנמכר 125 מ\"ל. אומת בעין 03/12/2026 (F157)."
- },
- "1946-kiehl-s-ultra-facial-cream-28ml": {
-  "05.jpg": "גודל אחר — על הצנצנת 125 מ\"ל; הנמכר 28. אומת בעין 03/12/2026 (F012).",
-  "06.jpg": "גודל אחר — על הצנצנת 125 מ\"ל; הנמכר 28. אומת בעין 03/12/2026 (F012)."
- },
- "1944-kiehl-s-ultra-facial-oil-free-gel-cream-28ml": {
-  "04.jpg": "גודל אחר — על הצנצנת 125 מ\"ל; הנמכר 28 (F011).",
-  "05.jpg": "גודל אחר — על הצנצנת 125 מ\"ל; הנמכר 28 (F011)."
- },
- "2633-color-wow-dream-coat-supernatural-spray-50ml": {
-  "07.jpg": "גודל אחר — על הבקבוק 200 מ\"ל; הנמכר 50 (F009)."
- },
- "550-elf-poreless-face-primer": {
-  "06.png": "גודל אחר — על הבקבוק 0.47 FL OZ (14 מ\"ל); הנמכר 30 (F001)."
- },
- "332-fenty-diamond-bomb-all-over-diamond-veil-trophy-": {
-  "08.jpg": "גוון אחר — הפודרה בתמונה ורודה-פנינה, לא הזהב של Trophy Wife. אומת בעין 03/12/2026 (F008)."
- },
- "1589-pixi-skintreats-vitamin-c-tonic-brightening-to": {
-  "02.jpg": "גודל אחר — על הבקבוק '3.4 fl.oz / 100 ml'; הנמכר 125 (תשובת טל). אומת בעין 03/12/2026 (F158).",
-  "05.jpg": "גודל אחר — על הבקבוק '3.4 fl.oz / 100 ml'; הנמכר 125 (תשובת טל). אומת בעין 03/12/2026 (F158)."
- },
- "2365-elf-makeup-mist-and-set-clear": {
-  "02.jpg": "גודל אחר — על הבקבוק 'NET 4.1 FL. OZ. (120ml)'; הנמכר 60. אומת בעין 03/12/2026 (F069)."
- },
- "1583-pixi-skintreats-clarity-tonic-exfoliating-tone": {
-  "02.jpg": "גודל אחר — '3.4 fl.oz / 100 ml'; הנמכר 125 (תשובת טל). אומת בעין 03/12/2026.",
-  "03.jpg": "גודל אחר — '3.4 fl.oz / 100 ml'; הנמכר 125 (תשובת טל). אומת בעין 03/12/2026.",
-  "04.jpg": "גודל אחר — '3.4 fl.oz / 100 ml'; הנמכר 125 (תשובת טל). אומת בעין 03/12/2026."
- },
- "2531-benefit-badgal-bang-volumising-mascara-pitch-black": {
-  "04.jpg": "גודל אחר — על הקופסה בתמונה '4.0 g Net wt. 0.14 oz' (המיני); הנמכר 8.5 גרם (תשובת טל). אומת בעין 03/12/2026."
- },
- "584-sol-de-janeiro-brazilian-4-play": {
-  "04.webp": "גודל אחר — הבקבוק בתמונה 385 מ\"ל; הנמכר 90 (תשובת טל)."
- },
- "1140-l-oreal-paris-plump-ambition-hyaluron-lip-oil-": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"601 WORTH IT\", בעוד הכרטיס הוא לוריאל פריז – שמן שפתיים Plump Ambition . נפתחה ואומתה בעין 03/12/2026 (F151)."
- },
- "1564-patrick-ta-major-headlines-double-take-creme-p": {
-  "02.png": "הדגמה של גוון אחר — על התמונה כתוב \"OUT OF OFFICE\", בעוד הכרטיס הוא She's That Girl. נפתחה ואומתה בעין 03/12/2026 (F156)."
- },
- "2160-huda-liquid-matte-mousse-berry-brown": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Berry Brown. נפתחה ואומתה בעין 03/12/2026 (F090).",
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Berry Brown. נפתחה ואומתה בעין 03/12/2026 (F090)."
- },
- "2162-huda-liquid-matte-mousse-rich-brown": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Rich Brown. נפתחה ואומתה בעין 03/12/2026 (F092).",
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Rich Brown. נפתחה ואומתה בעין 03/12/2026 (F092)."
- },
- "2163-huda-liquid-matte-mousse-warm-brown": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Warm Brown. נפתחה ואומתה בעין 03/12/2026 (F094).",
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Warm Brown. נפתחה ואומתה בעין 03/12/2026 (F094)."
- },
- "2164-huda-liquid-matte-mousse-mocha-mauve": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Mocha Mauve. נפתחה ואומתה בעין 03/12/2026 (F091).",
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Mocha Mauve. נפתחה ואומתה בעין 03/12/2026 (F091)."
- },
- "2165-huda-liquid-matte-mousse-baby-pink": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Baby Pink. נפתחה ואומתה בעין 03/12/2026 (F089).",
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Baby Pink. נפתחה ואומתה בעין 03/12/2026 (F089)."
- },
- "2166-huda-liquid-matte-mousse-rosy-nude": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Rosy Nude. נפתחה ואומתה בעין 03/12/2026 (F093).",
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Rosy Nude. נפתחה ואומתה בעין 03/12/2026 (F093)."
- },
- "2167-huda-fauxfilter-concealer-royal-icing": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 1.1N Royal Icing. נפתחה ואומתה בעין 03/12/2026 (F125).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2168-huda-fauxfilter-concealer-marshmallow": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 1.3G Marshmallow. נפתחה ואומתה בעין 03/12/2026 (F126).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2169-huda-fauxfilter-concealer-yogurt-drops": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 1.5B Yogurt Drops. נפתחה ואומתה בעין 03/12/2026 (F127).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2170-huda-fauxfilter-concealer-honey": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 1.7B Honey. נפתחה ואומתה בעין 03/12/2026 (F128).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2171-huda-fauxfilter-concealer-cotton-candy": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 2.3B Cotton Candy. נפתחה ואומתה בעין 03/12/2026 (F129).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2172-huda-fauxfilter-concealer-nougat": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 2.5G Nougat. נפתחה ואומתה בעין 03/12/2026 (F130).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2173-huda-fauxfilter-concealer-coconut-flakes": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 2.7N Coconut Flakes. נפתחה ואומתה בעין 03/12/2026 (F131).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2174-huda-fauxfilter-concealer-vanilla-swirl": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 3.1B Vanilla Swirl. נפתחה ואומתה בעין 03/12/2026 (F132).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2175-huda-fauxfilter-concealer-granola": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 4.5G Granola. נפתחה ואומתה בעין 03/12/2026 (F135).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2180-huda-soft-glow-blush-strawberry-latte": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"COTTON CANDY\", בעוד הכרטיס הוא Strawberry Latte. נפתחה ואומתה בעין 03/12/2026 (F085).",
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"COTTON CANDY\", בעוד הכרטיס הוא Strawberry Latte. נפתחה ואומתה בעין 03/12/2026 (F085)."
- },
- "2181-huda-soft-glow-blush-berry-fever": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BLACK CHERRY\", בעוד הכרטיס הוא Berry Fever. נפתחה ואומתה בעין 03/12/2026 (F083).",
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BLACK CHERRY\", בעוד הכרטיס הוא Berry Fever. נפתחה ואומתה בעין 03/12/2026 (F083)."
- },
- "2182-huda-fauxfilter-concealer-marmalade": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 3.3B Marmalade. נפתחה ואומתה בעין 03/12/2026 (F133).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2183-huda-fauxfilter-concealer-cookie-dough": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 4.3N Cookie Dough. נפתחה ואומתה בעין 03/12/2026 (F134).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2184-huda-easy-blur-foundation-110n-angel-food": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 110N אנג'ל פוד. נפתחה ואומתה בעין 03/12/2026 (F099).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2185-huda-easy-blur-foundation-120b-white": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 120B ונילה. נפתחה ואומתה בעין 03/12/2026 (F100).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2186-huda-easy-blur-foundation-140g-cashew": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 140G קשיו. נפתחה ואומתה בעין 03/12/2026 (F102).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2187-huda-easy-blur-foundation-150g-creme-brulee": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 150G קרם ברולה. נפתחה ואומתה בעין 03/12/2026 (F104).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2188-huda-easy-blur-foundation-200b-shortbread": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 200B שורטברד. נפתחה ואומתה בעין 03/12/2026 (F106).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2189-huda-easy-blur-foundation-210b-chai": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 210B צ'אי. נפתחה ואומתה בעין 03/12/2026 (F108).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2190-huda-easy-blur-foundation-220n-custard": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 220N קסטרד. נפתחה ואומתה בעין 03/12/2026 (F110).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2191-huda-easy-blur-foundation-230n-macaroon": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 230N מקרון. נפתחה ואומתה בעין 03/12/2026 (F112).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2192-huda-easy-blur-foundation-240n-toasted-white": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 240N טוסטד קוקונאט. נפתחה ואומתה בעין 03/12/2026 (F114).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2193-huda-easy-blur-foundation-250g-cheesecake": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 250G צ'יזקייק. נפתחה ואומתה בעין 03/12/2026 (F116).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2194-huda-easy-blur-foundation-255b-apple-pie": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 255B אפל פאי. נפתחה ואומתה בעין 03/12/2026 (F118).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2195-huda-easy-blur-foundation-300n-latte": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 300N לאטה. נפתחה ואומתה בעין 03/12/2026 (F120).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2196-huda-easy-blur-foundation-340g-baklava": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 340G בקלאווה. נפתחה ואומתה בעין 03/12/2026 (F122).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2344-huda-fauxfilter-corrector-pink-pomelo": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"CHERRY BLOSSOM\", בעוד הכרטיס הוא Pink Pomelo. נפתחה ואומתה בעין 03/12/2026 (F097).",
-  "05.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"CHERRY BLOSSOM\", בעוד הכרטיס הוא Pink Pomelo. נפתחה ואומתה בעין 03/12/2026 (F097).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2346-huda-fauxfilter-corrector-peach-light": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"CHERRY BLOSSOM\", בעוד הכרטיס הוא Peach Light. נפתחה ואומתה בעין 03/12/2026 (F095).",
-  "05.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"CHERRY BLOSSOM\", בעוד הכרטיס הוא Peach Light. נפתחה ואומתה בעין 03/12/2026 (F095).",
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2573-tarte-shape-tape-concealer-34s-medium-sand": {
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 34S medium sand. נפתחה ואומתה בעין 03/12/2026 (F138)."
- },
- "2574-tarte-shape-tape-concealer-38n-medium-tan-neutral": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 38N medium-tan neutral. נפתחה ואומתה בעין 03/12/2026 (F142).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 38N medium-tan neutral. נפתחה ואומתה בעין 03/12/2026 (F142)."
- },
- "2575-tarte-shape-tape-concealer-36s-medium-tan-sand": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 36S medium-tan sand. נפתחה ואומתה בעין 03/12/2026 (F141).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 36S medium-tan sand. נפתחה ואומתה בעין 03/12/2026 (F141)."
- },
- "2576-tarte-shape-tape-concealer-42s-tan-sand": {
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 42S tan sand. נפתחה ואומתה בעין 03/12/2026 (F143)."
- },
- "2577-tarte-shape-tape-concealer-35n-medium": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 35N medium. נפתחה ואומתה בעין 03/12/2026 (F140).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 35N medium. נפתחה ואומתה בעין 03/12/2026 (F140)."
- },
- "2578-tarte-shape-tape-concealer-35h-medium-honey": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 35H medium honey. נפתחה ואומתה בעין 03/12/2026 (F139).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 35H medium honey. נפתחה ואומתה בעין 03/12/2026 (F139)."
- },
- "2579-tarte-shape-tape-concealer-44h-tan": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 44H tan. נפתחה ואומתה בעין 03/12/2026 (F144).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 44H tan. נפתחה ואומתה בעין 03/12/2026 (F144)."
- },
- "2580-tarte-shape-tape-concealer-47h-tan-deep-honey": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 47H tan-deep honey. נפתחה ואומתה בעין 03/12/2026 (F145).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 47H tan-deep honey. נפתחה ואומתה בעין 03/12/2026 (F145)."
- },
- "2581-tarte-shape-tape-creamy-concealer-36s-medium-tan-sand": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 36S Medium-Tan Sand. נפתחה ואומתה בעין 03/12/2026 (F137)."
- },
- "2635-rare-brow-harmony-shape-fill-duo-blonde": {
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Blonde. נפתחה ואומתה בעין 03/12/2026 (F160).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Blonde. נפתחה ואומתה בעין 03/12/2026 (F160)."
- },
- "2636-rare-brow-harmony-shape-fill-duo-taupe": {
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Taupe. נפתחה ואומתה בעין 03/12/2026 (F163).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Taupe. נפתחה ואומתה בעין 03/12/2026 (F163)."
- },
- "2637-rare-brow-harmony-shape-fill-duo-light-brown": {
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Light Brown. נפתחה ואומתה בעין 03/12/2026 (F162).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Light Brown. נפתחה ואומתה בעין 03/12/2026 (F162)."
- },
- "2638-rare-brow-harmony-shape-fill-duo-brown": {
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Brown. נפתחה ואומתה בעין 03/12/2026 (F161).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Brown. נפתחה ואומתה בעין 03/12/2026 (F161)."
- },
- "2639-rare-brow-harmony-shape-fill-duo-auburn": {
-  "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Auburn. נפתחה ואומתה בעין 03/12/2026 (F159).",
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Auburn. נפתחה ואומתה בעין 03/12/2026 (F159)."
- },
- "401-rare-soft-pinch-luminous-powder-blush-hope": {
-  "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Cheer\", בעוד הכרטיס הוא Hope. נפתחה ואומתה בעין 03/12/2026 (F164)."
- },
- "441-dior-lip-glow-031-strawberry": {
-  "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"001 PINK\", בעוד הכרטיס הוא 031 Strawberry. נפתחה ואומתה בעין 03/12/2026 (F079)."
- },
- "442-dior-lip-glow-038-soft-nude": {
-  "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"001 PINK\", בעוד הכרטיס הוא 038 Soft Nude. נפתחה ואומתה בעין 03/12/2026 (F080)."
- },
- "1588-pixi-rose-tonic-size-4-2-oz": {
-  "01.jpg": "גודל אחר — על הבקבוק \"8.5 fl.oz / 250 ml\"; הנמכר 125 מ\"ל (טל קראה מהבקבוק 07/12/2026). נפתחה ואומתה בעין 07/12/2026.",
-  "05.jpg": "גודל אחר — על הבקבוק \"3.4 fl.oz / 100 ml\"; הנמכר 125 מ\"ל (טל קראה מהבקבוק 07/12/2026). נפתחה ואומתה בעין 07/12/2026."
- },
- "1871-rhode-pocket-blush-spicy-marg": {
-  "04.jpg": "הדגמה על פנים — לא פאקשוט מוצר. נפתחה ואומתה בעין 07/12/2026 (משלוח 18).",
-  "05.jpg": "הדגמה על פנים — לא פאקשוט מוצר. נפתחה ואומתה בעין 07/12/2026 (משלוח 18)."
- },
- "490-maybelline-super-stay-vinyl-ink-100-charmed": {
-  "03.jpg": "תמונה של מוצר אחר — Lifter Gloss. הכרטיס תוקן ל-Super Stay Vinyl Ink 100 Charmed לפי קריאה מהמוצר (טל 07/12/2026).",
-  "04.jpg": "תמונה של מוצר אחר — Lifter Gloss. הכרטיס תוקן ל-Super Stay Vinyl Ink 100 Charmed לפי קריאה מהמוצר (טל 07/12/2026).",
-  "05.jpg": "תמונה של מוצר אחר — Lifter Gloss. הכרטיס תוקן ל-Super Stay Vinyl Ink 100 Charmed לפי קריאה מהמוצר (טל 07/12/2026).",
-  "06.jpg": "תמונה של מוצר אחר — Lifter Gloss. הכרטיס תוקן ל-Super Stay Vinyl Ink 100 Charmed לפי קריאה מהמוצר (טל 07/12/2026)."
- },
- "418-morphe-v203-precision-smudger-eyeshadow-brush": {
-  "02.jpg": "תמונה של סט מברשות 16 חלקים — מוצר אחר. הכרטיס תוקן למברשת בודדת V203 (טל 07/12/2026).",
-  "03.jpg": "תמונה של סט מברשות 16 חלקים — מוצר אחר. הכרטיס תוקן למברשת בודדת V203 (טל 07/12/2026).",
-  "04.jpg": "תמונה של סט מברשות 16 חלקים — מוצר אחר. הכרטיס תוקן למברשת בודדת V203 (טל 07/12/2026)."
- },
- "577-too-faced-foundation-swan": {
-  "01.jpg": "מוצר אחר — Born This Way Soft Matte, לא Undetectable (29/12/2026)",
-  "02.jpg": "מוצר אחר — Born This Way Soft Matte, לא Undetectable (29/12/2026)",
-  "03.jpg": "מוצר אחר — Born This Way Soft Matte, לא Undetectable (29/12/2026)",
-  "04.jpg": "מוצר אחר — Born This Way Soft Matte, לא Undetectable (29/12/2026)",
-  "07.jpg": "מוצר אחר — Born This Way Soft Matte, לא Undetectable (29/12/2026)"
- },
- "529-elf-prime-stay-finishing-powder-fair-light": {
-  "01.png": "תמונת גוון Light/Medium (דגם 23212), זהה לתמונה הרשמית שלו; הכרטיס הוא Sheer — הושווה לאתר המותג 29/12/2026",
-  "02.jpg": "תמונת אריזה בגוון שלא זוהה, לא מהאתר הרשמי — 29/12/2026"
- },
- "277-fenty-gloss-bomb-stix-high-shine-gloss-stick-hot": {
-  "02.jpg": "תמונת Gloss Bomb Stix; המוצר הוא Gloss Bomb Universal — 29/12/2026",
-  "03.jpg": "תמונת Gloss Bomb Stix; המוצר הוא Gloss Bomb Universal — 29/12/2026",
-  "04.jpg": "תמונת Gloss Bomb Stix; המוצר הוא Gloss Bomb Universal — 29/12/2026",
-  "05.jpg": "תמונת Gloss Bomb Stix; המוצר הוא Gloss Bomb Universal — 29/12/2026",
-  "06.jpg": "תמונת Gloss Bomb Stix; המוצר הוא Gloss Bomb Universal — 29/12/2026"
- },
- "273-fenty-gloss-bomb-heat-universal-lip-luminizer-pl": {
-  "02.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026",
-  "03.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026",
-  "04.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026",
-  "05.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026",
-  "06.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026",
-  "07.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026"
- },
- "186-light-wand-pinkgasm": {
-  "01.jpg": "תמונת הגוון Pinkgasm; המוצר הוא Pinkgasm Sunset — 29/12/2026",
-  "02.jpg": "תמונת הגוון Pinkgasm; המוצר הוא Pinkgasm Sunset — 29/12/2026",
-  "03.jpg": "תמונת הגוון Pinkgasm; המוצר הוא Pinkgasm Sunset — 29/12/2026",
-  "04.jpg": "תמונת הגוון Pinkgasm; המוצר הוא Pinkgasm Sunset — 29/12/2026"
- },
- "2484-urban-decay-urban-decay-face-bond-luminizer-waterproof-liquid-hi": {
-  "01.jpg": "בקבוק של Space Cowboy — אומת מול לוקפנטסטיק 29/12"
- },
- "2483-urban-decay-urban-decay-face-bond-luminizer-waterproof-liquid-hi": {
-  "01.jpg": "בקבוק של PCH — אומת מול לוקפנטסטיק 29/12",
-  "02.jpg": "בקבוק של PCH — אומת מול לוקפנטסטיק 29/12",
-  "05.jpg": "בקבוק בגוון זהוב אחר"
- },
- "113-benefit-brow-powmade-2-warm-golden-blonde": {
-  "02.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
-  "03.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
-  "04.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
-  "05.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)"
- },
- "112-benefit-brow-powmade-2-5-neutral-blonde": {
-  "02.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
-  "03.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
-  "04.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
-  "05.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)"
- },
- "114-benefit-brow-powmade-3-75-warm-medium-brown": {
-  "02.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
-  "03.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
-  "04.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
-  "05.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)"
- },
- "116-brow-powmade-neutral-deep-brown": {
-  "02.jpg": "צנצנת בגוון אחר",
-  "03.jpg": "צנצנת בגוון אחר",
-  "04.jpg": "צנצנת בגוון אחר",
-  "05.jpg": "צנצנת בגוון אחר"
- },
- "117-brow-powmade-warm-black-brown": {
-  "02.jpg": "צנצנת בגוון אחר",
-  "03.jpg": "צנצנת בגוון אחר",
-  "04.jpg": "צנצנת בגוון אחר",
-  "05.jpg": "צנצנת בגוון אחר"
- },
- "437-anastasia-lip-gloss-butterscotch": {
-  "02.jpg": "גוון אחר של הגלוס",
-  "03.jpg": "גוון אחר של הגלוס",
-  "04.jpg": "גוון אחר של הגלוס",
-  "05.jpg": "גוון אחר של הגלוס",
-  "06.jpg": "גוון אחר של הגלוס",
-  "07.jpg": "גוון אחר של הגלוס",
-  "08.jpg": "גוון אחר של הגלוס"
- },
- "2368-huda-easy-bake-duo-loose-powder": {
-  "01.jpg": "תמונת קמפיין עם הגוון Cherry Peach, לא Pink Ube"
- },
- "2345-huda-fauxfilter-corrector-cherry-blossom": {
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2399-e-l-f-camo-liquid-blush-berry-well": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2417-e-l-f-camo-liquid-blush-bold-faced-lilac": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2416-e-l-f-camo-liquid-blush-cheeky-lychee": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2398-e-l-f-camo-liquid-blush-coral-crush": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2396-e-l-f-camo-liquid-blush-dusty-rose": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2395-e-l-f-camo-liquid-blush-peach-perfect": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2400-e-l-f-camo-liquid-blush-pinky-promise": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2397-e-l-f-camo-liquid-blush-suave-mauve": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "678-e-l-f-camo-liquid-blush-copper-etiquette-0-13-": {
-  "01.jpg": "29/12/2026: כפילות של התמונה הראשית החדשה"
- },
- "2409-e-l-f-camo-liquid-bronzer-contour-3-light-clair": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
-  "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2410-e-l-f-camo-liquid-bronzer-contour-4-light-medium": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
-  "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2411-e-l-f-camo-liquid-bronzer-contour-5-medium": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
-  "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2412-e-l-f-camo-liquid-bronzer-contour-6-tan-bronze": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
-  "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2413-e-l-f-camo-liquid-bronzer-contour-8-deep-intense": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
-  "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2414-e-l-f-camo-liquid-bronzer-contour-9-deep-rich-intense": {
-  "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
-  "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2551-kvd-good-apple-full-coverage-concealer-light-109": {
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
-  "02.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2553-kvd-good-apple-full-coverage-concealer-light-114": {
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
-  "02.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2552-kvd-good-apple-full-coverage-concealer-medium-149": {
-  "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
-  "02.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
- },
- "2501-pixi-by-petra-pixi-by-petra-endless-silky-eye-pen-lush-lavender-0-": {
-  "01.jpg": "29/12/2026: זהה ל-00.jpg",
-  "02.jpg": "29/12/2026: תמונה חתוכה"
- },
- "1934-vs-st-tropez-7ml": {
-  "01.jpg": "29/12/2026: תמונה של גודל אחר (הבקבוק הגדול)",
-  "02.jpg": "29/12/2026: תמונה של גודל אחר (הבקבוק הגדול)",
-  "03.jpg": "29/12/2026: אותה תמונה לפני הסרת הרקע"
- },
- "1038-kiehl-s-calming-mask-calendula-petal-infused-t": {
-  "01.png": "29/12/2026: צנצנת 100 מ\"ל; הנמכר 28 מ\"ל"
- },
- "200-ct-airbrush-flawless-setting-spray-30ml": {
-  "01.jpg": "29/12/2026: בקבוק 100 מ\"ל, הכרטיס הוא 34 מ\"ל"
- },
- "660-e-l-f-blush-blushing-0-18oz-finish-paraben-fre": {
-  "01.jpg": "29/12/2026: צילום ישן בגוון כהה מהתמונה הרשמית",
-  "02.jpg": "29/12/2026: צילום ישן בגוון כהה מהתמונה הרשמית",
-  "03.jpg": "29/12/2026: צילום ישן בגוון כהה מהתמונה הרשמית",
-  "04.jpg": "29/12/2026: צילום ישן בגוון כהה מהתמונה הרשמית"
- },
- "2568-hourglass-ambient-soft-glow-foundation-2-5": {
-  "01.jpg": "29/12/2026: גוון בהיר מהתמונה הרשמית של 2.5"
- },
- "978-hourglass-vanish-airbrush-concealer": {
-  "04.jpg": "29/12/2026: תמונה של Sand 1.45",
-  "05.jpg": "29/12/2026: תמונה של Bisque 1.8"
- },
- "2495-beautyblender-beautyblender-besties-glitter-blend-cleanse-4-piece-": {
-  "03.jpg": "29/12/2026: אותה תמונה כמו הראשית"
- },
- "2467-sephora-favorites-nude-energy-lip-kit": {
-  "02.jpg": "30/12/2026: תמונה שנוצרה בבינה מלאכותית, מציגה מוצרים שאינם בערכה (גלוס פטריק טא במקום באלם)"
- },
- "1777-morphe-james-charles-brush-set": {
-  "02.jpg": "30/12/2026: הנרתיק הרחב של הסט הגדול, לא של סט שבע המברשות",
-  "03.jpg": "30/12/2026: בנרתיק מברשות פנים בהירות שאינן בסט"
- },
- "94-rose-metals-deluxe-trio": {
-  "05.jpg": "30/12/2026: אותה תמונה מוצגת כראשית בשם 00.jpg"
- },
- "2138-urban-decay-all-nighter-double-dose-duo": {
-  "01.jpg": "קופסה אחרת (Seeing Double); אומת מצילום 30/12/2026",
-  "04.jpg": "קופסה אחרת (Metal Mania Double Dose); אומת מצילום 30/12/2026"
- }
+  "_how": "רשימת תמונות שלא ייכנסו לאתר. מפתח = תיקיית הכרטיס ב-knowledge/, ערך = {קובץ: סיבה}. הקבצים לא נמחקים.",
+  "_reviewed": "06/10/2026 — 1,869 תמונות נבדקו בעין בשני סבבים (409 מכרטיסים חדשים + 1,460 ריבועיות עם רקע לא אחיד). | 25/11/2026 — נוספו 9 תמונות גוון זר ב-4 כרטיסים (מחקר קודקס 24/11, אומת בניהול ובעין בצ'אט המחקר). | 25/11/2026 סבב ב — עוד 5 תמונות ב-4 כרטיסים (נמדד מרחק גוון מול תמונת ייחוס + בדיקה בעין). | 25/11/2026 סבב ג — פיקסי טונר רטינול: הוסתרו גדלים 250 ו-100, אחרי שטל אישרה 125. | 25/11/2026 — 2486 אסתי לאודר: הוסתרו שתי תמונות בגוון שכן. | 26/11/2026 — אנסטסיה Peach: הוסתרה תמונה של שלישייה אחרת, לפי הראיות שבכרטיס עצמו. | 29/12/2026 — בנפיט POWmade, אורבן דיקיי Luminizer, אנסטסיה Butterscotch: תמונות של מוצר או גוון אחר.",
+  "2520-gucci-gucci-eternite-de-beaute-24h-wear-breathable-foundat": {
+    "99-hand.jpg": "ביד, בחנות — צילום של נמרוד"
+  },
+  "2521-made-by-mitchell-made-by-mitchell-xpresso-3-shades-eyeliner-bundle-3-": {
+    "01.jpg": "קופסה ביד",
+    "02.jpg": "קופסה פתוחה על משטח"
+  },
+  "2526-e-l-f-e-l-f-skin-mini-superclarify-gel-cleanser-with-niaci": {
+    "99-hand.jpg": "ביד"
+  },
+  "2135-tatcha-the-kissu-lip-mask-gold-leaf": {
+    "02.jpg": "ביד, על תיק",
+    "03.jpg": "בידיים",
+    "04.jpg": "מריחה על היד"
+  },
+  "2052-victorias-secret-vs-him-platinum-3pc-gift-set": {
+    "02.jpg": "צילום טלפון על רקע מבריק",
+    "03.jpg": "צילום טלפון",
+    "04.jpg": "צילום טלפון",
+    "05.jpg": "גב הקופסה"
+  },
+  "1984-the-ordinary-the-most-loved-set": {
+    "05.jpg": "על משטח בבית",
+    "04.jpg": "גבולי — צילום משווק על דלפק"
+  },
+  "513-morphe-m431-brush": {
+    "04.jpg": "ביד, על מגבת"
+  },
+  "1770-makeup-forever-blush-glow": {
+    "03.jpg": "על בד"
+  },
+  "2136-pixi-botanical-collagen-tonic-125ml": {
+    "04.jpg": "מדף בחנות"
+  },
+  "562-kryolan-setting-spray-300ml": {
+    "04.jpg": "בבית, ליד מקרר"
+  },
+  "1762-gucci-lip-511-madge-red": {
+    "05.jpg": "ביד"
+  },
+  "206-clarins-total-eye-lift": {
+    "04.jpg": "ביד",
+    "03.jpg": "גבולי — צילום משווק על אבן"
+  },
+  "1794-nars-luminizing-powder-ophelia": {
+    "02.jpg": "ביד, עם כיתוב של משווק"
+  },
+  "1590-pixi-by-petra-on-the-glow-blush-fleur-0-6oz": {
+    "03.jpg": "צילום טלפון של קופסה, לא תמונה מקצועית (29/12)."
+  },
+  "2370-kayali-oudgasm-cafe-oud-19-50": {
+    "03.jpg": "גבולי — צנצנת קפה, המוצר לא בתמונה"
+  },
+  "688-e-l-f-cosmetics-flawless-brightening-concealer": {
+    "03.jpg": "גוון אחר — Deep 50 W (מק\"ט 84629); המוצר שלנו בהיר. אומת 25/11 מול תמונת ייחוס לפי ברקוד 609332846203.",
+    "04.jpg": "גוון אחר — סווטץ' Deep 50 W. אומת 25/11.",
+    "06.jpg": "גוון אחר — עט Deep 50 W. אומת 25/11."
+  },
+  "854-e-l-f-soft-glam-satin-concealer-31-medium-neut": {
+    "05.jpg": "גוון אחר — 10 Fair Cool; הכרטיס הוא 31 Medium Neutral. אומת 25/11 מול תמונת ייחוס לפי ברקוד 609332851887.",
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"10 FAIR COOL\", בעוד הכרטיס הוא אי.אל.אף – קונסילר סאטן Soft Glam (גוון . נפתחה ואומתה בעין 03/12/2026 (F071)."
+  },
+  "496-milk-makeup-jelly-tint-splash": {
+    "02.jpg": "גוון אחר — Burst (ורוד פופי); הכרטיס הוא Splash (ברי). אומת 25/11 מול אתר מילק, הפרש 1.6 מול Burst ו-10+ מול כל גוון אחר.",
+    "03.jpg": "גוון אחר — Burst. אומת 25/11, הפרש 2.8 מול Burst."
+  },
+  "134-pixi-superglow-petaldew": {
+    "04.jpg": "גוון אחר — IcePearl, השם מודפס על התמונה; הכרטיס הוא PetalDew. אומת 25/11.",
+    "05.jpg": "גוון אחר — GildedGold, השם מודפס על התמונה. אומת 25/11.",
+    "06.jpg": "גוון אחר — NaturaLustre, השם מודפס על התמונה. אומת 25/11."
+  },
+  "1387-nars-radiant-creamy-concealer": {
+    "01.jpg": "גוון אחר — חום-כהה, הכרטיס הוא Crema Catalana. נמדד 25/11: מרחק גוון 64 מתמונת הייחוס, מול 10–11 ב-03/04/05.",
+    "02.jpg": "גוון אחר — צהבהב-ירקרק. נמדד 25/11: מרחק גוון 35 מתמונת הייחוס."
+  },
+  "1080-laura-mercier-real-flawless-weightless-perfect": {
+    "02.jpg": "גוון אחר — כהה בהרבה מ-2C1. נמדד 25/11: מרחק גוון 68, מול 1–2 ב-01/03/04."
+  },
+  "649-e-l-f-16hr-camo-concealer-medium-neutral-0-203": {
+    "06.jpg": "מוצר אחר — שפופרת עם מכסה שחור ונוזל זהוב. נמדד 25/11: מרחק גוון 66, מול 1–19 בשאר."
+  },
+  "2062-rare-beauty-by-selena-gomez-liquid-touch-weigh": {
+    "02.jpg": "גוון אחר — כהה וחום יותר מ-330N. נמדד 25/11: מרחק גוון 48 מתמונת הייחוס, מול 3.7 ב-01 ו-1.0 ב-03."
+  },
+  "1587-pixi-by-petra-skintreats-retinol-tonic-volumiz": {
+    "03.jpg": "גודל אחר — בקבוק 250 מ\"ל; המוצר שלנו 125 מ\"ל (אומת מול הקופסה בבדיקה בחנות, טל 25/11).",
+    "04.jpg": "גודל אחר — בקבוק 100 מ\"ל; המוצר שלנו 125 מ\"ל (אומת מול הקופסה, טל 25/11)."
+  },
+  "2486-estee-lauder-este-e-lauder-double-wear-stay-in-place-makeup-spf-1": {
+    "05.jpg": "גוון אחר — הטון קרוב ל-2W1 Dawn (הפרש 15.6) ורחוק מהכרטיס עצמו (26.6); 01 ו-02 מסכימות ביניהן. נבדק 25/11.",
+    "06.jpg": "גוון אחר — אותו טון כמו 05 (הפרש 14.1 מ-2W1 Dawn, 27.7 מהכרטיס). נבדק 25/11."
+  },
+  "92-magic-touch-blush-trio-peach": {
+    "06.jpg": "שלישייה אחרת — שלושת הפנים מג'נטה/ורוד בהיר, בלי מוב. לפי טבלת הסווטשים שבכרטיס עצמו (03) ולפי תיאור המוצר, Peach = Cool Pink / Carnation Pink / Mauve, וזה מה שמופיע ב-01 וב-04 (דוגמנית עם הפלטה, 'MODEL WEARS: PEACH'). נבדק 26/11."
+  },
+  "469-dior-addict-lip-maximizer-026-intense-mauve": {
+    "04.jpg": "אינה תמונת מוצר — סמל 'תמונה שבורה'. אומת בעין 03/12/2026 (F081)."
+  },
+  "471-dior-addict-lip-maximizer-037-intense-rose": {
+    "04.jpg": "אינה תמונת מוצר — סמל 'תמונה שבורה'. אומת בעין 03/12/2026 (F082)."
+  },
+  "1094-laura-mercier-loose-setting-powder-translucent": {
+    "06.jpg": "אינה תמונת מוצר — מציין מקום של Sears, 'No image available'. אומת בעין 03/12/2026 (F150)."
+  },
+  "495-got2b-glued-glue": {
+    "03.png": "גודל אחר — על השפופרת 'NET WT. 6 OZ (170 g)'; הנמכר 35 גרם. אומת בעין 03/12/2026 (F077).",
+    "04.jpg": "גודל אחר — על השפופרת 'NET WT 6 OZ (170 g)'; הנמכר 35 גרם. אומת בעין 03/12/2026 (F077)."
+  },
+  "394-rare-soft-pinch-liquid-blush-grateful": {
+    "02.jpg": "גודל אחר — על האריזה '0.11 fl. oz. / 3.2 mL'; הנמכר 7.5 מ\"ל. אומת בעין 03/12/2026 (F165)."
+  },
+  "1608-rare-beauty-by-selena-gomez-soft-pinch-dewy-li": {
+    "02.jpg": "גודל אחר — על האריזה '0.11 fl. oz. / 3.2 mL'; הנמכר 7.5 מ\"ל. אומת בעין 03/12/2026 (F166)."
+  },
+  "1993-victoria-s-secret-angel-stories-new-york-perfume": {
+    "03.jpg": "האריזה המצולמת נושאת ברקוד 0667559277798 — אינו הברקוד שאנחנו מוכרים (198765087869). אומת בעין מהתמונה עצמה 03/12/2026 (F136)."
+  },
+  "1582-pixi-skintreats-antioxidant-tonic-protective-r": {
+    "03.png": "גודל אחר — על הבקבוק '3.4 fl.oz / 100 ml'; הנמכר 125 מ\"ל. אומת בעין 03/12/2026 (F157).",
+    "04.jpg": "גודל אחר — על הבקבוק '3.4 fl.oz / 100 ml'; הנמכר 125 מ\"ל. אומת בעין 03/12/2026 (F157)."
+  },
+  "1946-kiehl-s-ultra-facial-cream-28ml": {
+    "05.jpg": "גודל אחר — על הצנצנת 125 מ\"ל; הנמכר 28. אומת בעין 03/12/2026 (F012).",
+    "06.jpg": "גודל אחר — על הצנצנת 125 מ\"ל; הנמכר 28. אומת בעין 03/12/2026 (F012)."
+  },
+  "1944-kiehl-s-ultra-facial-oil-free-gel-cream-28ml": {
+    "04.jpg": "גודל אחר — על הצנצנת 125 מ\"ל; הנמכר 28 (F011).",
+    "05.jpg": "גודל אחר — על הצנצנת 125 מ\"ל; הנמכר 28 (F011)."
+  },
+  "2633-color-wow-dream-coat-supernatural-spray-50ml": {
+    "07.jpg": "גודל אחר — על הבקבוק 200 מ\"ל; הנמכר 50 (F009)."
+  },
+  "550-elf-poreless-face-primer": {
+    "06.png": "גודל אחר — על הבקבוק 0.47 FL OZ (14 מ\"ל); הנמכר 30 (F001)."
+  },
+  "332-fenty-diamond-bomb-all-over-diamond-veil-trophy-": {
+    "08.jpg": "גוון אחר — הפודרה בתמונה ורודה-פנינה, לא הזהב של Trophy Wife. אומת בעין 03/12/2026 (F008)."
+  },
+  "1589-pixi-skintreats-vitamin-c-tonic-brightening-to": {
+    "02.jpg": "גודל אחר — על הבקבוק '3.4 fl.oz / 100 ml'; הנמכר 125 (תשובת טל). אומת בעין 03/12/2026 (F158).",
+    "05.jpg": "גודל אחר — על הבקבוק '3.4 fl.oz / 100 ml'; הנמכר 125 (תשובת טל). אומת בעין 03/12/2026 (F158)."
+  },
+  "2365-elf-makeup-mist-and-set-clear": {
+    "02.jpg": "גודל אחר — על הבקבוק 'NET 4.1 FL. OZ. (120ml)'; הנמכר 60. אומת בעין 03/12/2026 (F069)."
+  },
+  "1583-pixi-skintreats-clarity-tonic-exfoliating-tone": {
+    "02.jpg": "גודל אחר — '3.4 fl.oz / 100 ml'; הנמכר 125 (תשובת טל). אומת בעין 03/12/2026.",
+    "03.jpg": "גודל אחר — '3.4 fl.oz / 100 ml'; הנמכר 125 (תשובת טל). אומת בעין 03/12/2026.",
+    "04.jpg": "גודל אחר — '3.4 fl.oz / 100 ml'; הנמכר 125 (תשובת טל). אומת בעין 03/12/2026."
+  },
+  "2531-benefit-badgal-bang-volumising-mascara-pitch-black": {
+    "04.jpg": "גודל אחר — על הקופסה בתמונה '4.0 g Net wt. 0.14 oz' (המיני); הנמכר 8.5 גרם (תשובת טל). אומת בעין 03/12/2026."
+  },
+  "584-sol-de-janeiro-brazilian-4-play": {
+    "04.webp": "גודל אחר — הבקבוק בתמונה 385 מ\"ל; הנמכר 90 (תשובת טל).",
+    "01.webp": "עיצוב אריזה חדש; אצלנו העיצוב הקודם (צילום חנות, 30/12/2026).",
+    "02.webp": "עיצוב אריזה חדש; אצלנו העיצוב הקודם (צילום חנות, 30/12/2026).",
+    "03.webp": "עיצוב אריזה חדש; אצלנו העיצוב הקודם (צילום חנות, 30/12/2026)."
+  },
+  "1140-l-oreal-paris-plump-ambition-hyaluron-lip-oil-": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"601 WORTH IT\", בעוד הכרטיס הוא לוריאל פריז – שמן שפתיים Plump Ambition . נפתחה ואומתה בעין 03/12/2026 (F151)."
+  },
+  "1564-patrick-ta-major-headlines-double-take-creme-p": {
+    "02.png": "הדגמה של גוון אחר — על התמונה כתוב \"OUT OF OFFICE\", בעוד הכרטיס הוא She's That Girl. נפתחה ואומתה בעין 03/12/2026 (F156)."
+  },
+  "2160-huda-liquid-matte-mousse-berry-brown": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Berry Brown. נפתחה ואומתה בעין 03/12/2026 (F090).",
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Berry Brown. נפתחה ואומתה בעין 03/12/2026 (F090)."
+  },
+  "2162-huda-liquid-matte-mousse-rich-brown": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Rich Brown. נפתחה ואומתה בעין 03/12/2026 (F092).",
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Rich Brown. נפתחה ואומתה בעין 03/12/2026 (F092)."
+  },
+  "2163-huda-liquid-matte-mousse-warm-brown": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Warm Brown. נפתחה ואומתה בעין 03/12/2026 (F094).",
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Warm Brown. נפתחה ואומתה בעין 03/12/2026 (F094)."
+  },
+  "2164-huda-liquid-matte-mousse-mocha-mauve": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Mocha Mauve. נפתחה ואומתה בעין 03/12/2026 (F091).",
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Mocha Mauve. נפתחה ואומתה בעין 03/12/2026 (F091)."
+  },
+  "2165-huda-liquid-matte-mousse-baby-pink": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Baby Pink. נפתחה ואומתה בעין 03/12/2026 (F089).",
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Baby Pink. נפתחה ואומתה בעין 03/12/2026 (F089)."
+  },
+  "2166-huda-liquid-matte-mousse-rosy-nude": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Rosy Nude. נפתחה ואומתה בעין 03/12/2026 (F093).",
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BOMBSHELL PINKY BROWN\", בעוד הכרטיס הוא Rosy Nude. נפתחה ואומתה בעין 03/12/2026 (F093)."
+  },
+  "2167-huda-fauxfilter-concealer-royal-icing": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 1.1N Royal Icing. נפתחה ואומתה בעין 03/12/2026 (F125).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2168-huda-fauxfilter-concealer-marshmallow": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 1.3G Marshmallow. נפתחה ואומתה בעין 03/12/2026 (F126).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2169-huda-fauxfilter-concealer-yogurt-drops": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 1.5B Yogurt Drops. נפתחה ואומתה בעין 03/12/2026 (F127).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2170-huda-fauxfilter-concealer-honey": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 1.7B Honey. נפתחה ואומתה בעין 03/12/2026 (F128).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2171-huda-fauxfilter-concealer-cotton-candy": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 2.3B Cotton Candy. נפתחה ואומתה בעין 03/12/2026 (F129).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2172-huda-fauxfilter-concealer-nougat": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 2.5G Nougat. נפתחה ואומתה בעין 03/12/2026 (F130).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2173-huda-fauxfilter-concealer-coconut-flakes": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 2.7N Coconut Flakes. נפתחה ואומתה בעין 03/12/2026 (F131).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2174-huda-fauxfilter-concealer-vanilla-swirl": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 3.1B Vanilla Swirl. נפתחה ואומתה בעין 03/12/2026 (F132).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2175-huda-fauxfilter-concealer-granola": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 4.5G Granola. נפתחה ואומתה בעין 03/12/2026 (F135).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2180-huda-soft-glow-blush-strawberry-latte": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"COTTON CANDY\", בעוד הכרטיס הוא Strawberry Latte. נפתחה ואומתה בעין 03/12/2026 (F085).",
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"COTTON CANDY\", בעוד הכרטיס הוא Strawberry Latte. נפתחה ואומתה בעין 03/12/2026 (F085)."
+  },
+  "2181-huda-soft-glow-blush-berry-fever": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BLACK CHERRY\", בעוד הכרטיס הוא Berry Fever. נפתחה ואומתה בעין 03/12/2026 (F083).",
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"BLACK CHERRY\", בעוד הכרטיס הוא Berry Fever. נפתחה ואומתה בעין 03/12/2026 (F083)."
+  },
+  "2182-huda-fauxfilter-concealer-marmalade": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 3.3B Marmalade. נפתחה ואומתה בעין 03/12/2026 (F133).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2183-huda-fauxfilter-concealer-cookie-dough": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"GRAHAM CRACKER 4.1G\", בעוד הכרטיס הוא 4.3N Cookie Dough. נפתחה ואומתה בעין 03/12/2026 (F134).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2184-huda-easy-blur-foundation-110n-angel-food": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 110N אנג'ל פוד. נפתחה ואומתה בעין 03/12/2026 (F099).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2185-huda-easy-blur-foundation-120b-white": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 120B ונילה. נפתחה ואומתה בעין 03/12/2026 (F100).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2186-huda-easy-blur-foundation-140g-cashew": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 140G קשיו. נפתחה ואומתה בעין 03/12/2026 (F102).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2187-huda-easy-blur-foundation-150g-creme-brulee": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 150G קרם ברולה. נפתחה ואומתה בעין 03/12/2026 (F104).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2188-huda-easy-blur-foundation-200b-shortbread": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 200B שורטברד. נפתחה ואומתה בעין 03/12/2026 (F106).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2189-huda-easy-blur-foundation-210b-chai": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 210B צ'אי. נפתחה ואומתה בעין 03/12/2026 (F108).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2190-huda-easy-blur-foundation-220n-custard": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 220N קסטרד. נפתחה ואומתה בעין 03/12/2026 (F110).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2191-huda-easy-blur-foundation-230n-macaroon": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 230N מקרון. נפתחה ואומתה בעין 03/12/2026 (F112).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2192-huda-easy-blur-foundation-240n-toasted-white": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 240N טוסטד קוקונאט. נפתחה ואומתה בעין 03/12/2026 (F114).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2193-huda-easy-blur-foundation-250g-cheesecake": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 250G צ'יזקייק. נפתחה ואומתה בעין 03/12/2026 (F116).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2194-huda-easy-blur-foundation-255b-apple-pie": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 255B אפל פאי. נפתחה ואומתה בעין 03/12/2026 (F118).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2195-huda-easy-blur-foundation-300n-latte": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 300N לאטה. נפתחה ואומתה בעין 03/12/2026 (F120).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2196-huda-easy-blur-foundation-340g-baklava": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"400G MACCHIATO\", בעוד הכרטיס הוא 340G בקלאווה. נפתחה ואומתה בעין 03/12/2026 (F122).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2344-huda-fauxfilter-corrector-pink-pomelo": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"CHERRY BLOSSOM\", בעוד הכרטיס הוא Pink Pomelo. נפתחה ואומתה בעין 03/12/2026 (F097).",
+    "05.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"CHERRY BLOSSOM\", בעוד הכרטיס הוא Pink Pomelo. נפתחה ואומתה בעין 03/12/2026 (F097).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2346-huda-fauxfilter-corrector-peach-light": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"CHERRY BLOSSOM\", בעוד הכרטיס הוא Peach Light. נפתחה ואומתה בעין 03/12/2026 (F095).",
+    "05.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"CHERRY BLOSSOM\", בעוד הכרטיס הוא Peach Light. נפתחה ואומתה בעין 03/12/2026 (F095).",
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2573-tarte-shape-tape-concealer-34s-medium-sand": {
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 34S medium sand. נפתחה ואומתה בעין 03/12/2026 (F138)."
+  },
+  "2574-tarte-shape-tape-concealer-38n-medium-tan-neutral": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 38N medium-tan neutral. נפתחה ואומתה בעין 03/12/2026 (F142).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 38N medium-tan neutral. נפתחה ואומתה בעין 03/12/2026 (F142)."
+  },
+  "2575-tarte-shape-tape-concealer-36s-medium-tan-sand": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 36S medium-tan sand. נפתחה ואומתה בעין 03/12/2026 (F141).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 36S medium-tan sand. נפתחה ואומתה בעין 03/12/2026 (F141)."
+  },
+  "2576-tarte-shape-tape-concealer-42s-tan-sand": {
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 42S tan sand. נפתחה ואומתה בעין 03/12/2026 (F143)."
+  },
+  "2577-tarte-shape-tape-concealer-35n-medium": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 35N medium. נפתחה ואומתה בעין 03/12/2026 (F140).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 35N medium. נפתחה ואומתה בעין 03/12/2026 (F140)."
+  },
+  "2578-tarte-shape-tape-concealer-35h-medium-honey": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 35H medium honey. נפתחה ואומתה בעין 03/12/2026 (F139).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 35H medium honey. נפתחה ואומתה בעין 03/12/2026 (F139)."
+  },
+  "2579-tarte-shape-tape-concealer-44h-tan": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 44H tan. נפתחה ואומתה בעין 03/12/2026 (F144).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 44H tan. נפתחה ואומתה בעין 03/12/2026 (F144)."
+  },
+  "2580-tarte-shape-tape-concealer-47h-tan-deep-honey": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 47H tan-deep honey. נפתחה ואומתה בעין 03/12/2026 (F145).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 47H tan-deep honey. נפתחה ואומתה בעין 03/12/2026 (F145)."
+  },
+  "2581-tarte-shape-tape-creamy-concealer-36s-medium-tan-sand": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Kaitlyn in 48G / Jenn in 34S / Aashna in 42S / Stephanie in 35N\", בעוד הכרטיס הוא 36S Medium-Tan Sand. נפתחה ואומתה בעין 03/12/2026 (F137)."
+  },
+  "2635-rare-brow-harmony-shape-fill-duo-blonde": {
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Blonde. נפתחה ואומתה בעין 03/12/2026 (F160).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Blonde. נפתחה ואומתה בעין 03/12/2026 (F160)."
+  },
+  "2636-rare-brow-harmony-shape-fill-duo-taupe": {
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Taupe. נפתחה ואומתה בעין 03/12/2026 (F163).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Taupe. נפתחה ואומתה בעין 03/12/2026 (F163)."
+  },
+  "2637-rare-brow-harmony-shape-fill-duo-light-brown": {
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Light Brown. נפתחה ואומתה בעין 03/12/2026 (F162).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Light Brown. נפתחה ואומתה בעין 03/12/2026 (F162)."
+  },
+  "2638-rare-brow-harmony-shape-fill-duo-brown": {
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Brown. נפתחה ואומתה בעין 03/12/2026 (F161).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Brown. נפתחה ואומתה בעין 03/12/2026 (F161)."
+  },
+  "2639-rare-brow-harmony-shape-fill-duo-auburn": {
+    "03.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Auburn. נפתחה ואומתה בעין 03/12/2026 (F159).",
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"SAJE IS WEARING BLACK\", בעוד הכרטיס הוא Auburn. נפתחה ואומתה בעין 03/12/2026 (F159)."
+  },
+  "401-rare-soft-pinch-luminous-powder-blush-hope": {
+    "04.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"Cheer\", בעוד הכרטיס הוא Hope. נפתחה ואומתה בעין 03/12/2026 (F164)."
+  },
+  "441-dior-lip-glow-031-strawberry": {
+    "06.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"001 PINK\", בעוד הכרטיס הוא 031 Strawberry. נפתחה ואומתה בעין 03/12/2026 (F079)."
+  },
+  "442-dior-lip-glow-038-soft-nude": {
+    "02.jpg": "הדגמה של גוון אחר — על התמונה כתוב \"001 PINK\", בעוד הכרטיס הוא 038 Soft Nude. נפתחה ואומתה בעין 03/12/2026 (F080)."
+  },
+  "1588-pixi-rose-tonic-size-4-2-oz": {
+    "01.jpg": "גודל אחר — על הבקבוק \"8.5 fl.oz / 250 ml\"; הנמכר 125 מ\"ל (טל קראה מהבקבוק 07/12/2026). נפתחה ואומתה בעין 07/12/2026.",
+    "05.jpg": "גודל אחר — על הבקבוק \"3.4 fl.oz / 100 ml\"; הנמכר 125 מ\"ל (טל קראה מהבקבוק 07/12/2026). נפתחה ואומתה בעין 07/12/2026."
+  },
+  "1871-rhode-pocket-blush-spicy-marg": {
+    "04.jpg": "הדגמה על פנים — לא פאקשוט מוצר. נפתחה ואומתה בעין 07/12/2026 (משלוח 18).",
+    "05.jpg": "הדגמה על פנים — לא פאקשוט מוצר. נפתחה ואומתה בעין 07/12/2026 (משלוח 18)."
+  },
+  "490-maybelline-super-stay-vinyl-ink-100-charmed": {
+    "03.jpg": "תמונה של מוצר אחר — Lifter Gloss. הכרטיס תוקן ל-Super Stay Vinyl Ink 100 Charmed לפי קריאה מהמוצר (טל 07/12/2026).",
+    "04.jpg": "תמונה של מוצר אחר — Lifter Gloss. הכרטיס תוקן ל-Super Stay Vinyl Ink 100 Charmed לפי קריאה מהמוצר (טל 07/12/2026).",
+    "05.jpg": "תמונה של מוצר אחר — Lifter Gloss. הכרטיס תוקן ל-Super Stay Vinyl Ink 100 Charmed לפי קריאה מהמוצר (טל 07/12/2026).",
+    "06.jpg": "תמונה של מוצר אחר — Lifter Gloss. הכרטיס תוקן ל-Super Stay Vinyl Ink 100 Charmed לפי קריאה מהמוצר (טל 07/12/2026)."
+  },
+  "418-morphe-v203-precision-smudger-eyeshadow-brush": {
+    "02.jpg": "תמונה של סט מברשות 16 חלקים — מוצר אחר. הכרטיס תוקן למברשת בודדת V203 (טל 07/12/2026).",
+    "03.jpg": "תמונה של סט מברשות 16 חלקים — מוצר אחר. הכרטיס תוקן למברשת בודדת V203 (טל 07/12/2026).",
+    "04.jpg": "תמונה של סט מברשות 16 חלקים — מוצר אחר. הכרטיס תוקן למברשת בודדת V203 (טל 07/12/2026)."
+  },
+  "577-too-faced-foundation-swan": {
+    "01.jpg": "מוצר אחר — Born This Way Soft Matte, לא Undetectable (29/12/2026)",
+    "02.jpg": "מוצר אחר — Born This Way Soft Matte, לא Undetectable (29/12/2026)",
+    "03.jpg": "מוצר אחר — Born This Way Soft Matte, לא Undetectable (29/12/2026)",
+    "04.jpg": "מוצר אחר — Born This Way Soft Matte, לא Undetectable (29/12/2026)",
+    "07.jpg": "מוצר אחר — Born This Way Soft Matte, לא Undetectable (29/12/2026)"
+  },
+  "529-elf-prime-stay-finishing-powder-fair-light": {
+    "01.png": "תמונת גוון Light/Medium (דגם 23212), זהה לתמונה הרשמית שלו; הכרטיס הוא Sheer — הושווה לאתר המותג 29/12/2026",
+    "02.jpg": "תמונת אריזה בגוון שלא זוהה, לא מהאתר הרשמי — 29/12/2026"
+  },
+  "277-fenty-gloss-bomb-stix-high-shine-gloss-stick-hot": {
+    "02.jpg": "תמונת Gloss Bomb Stix; המוצר הוא Gloss Bomb Universal — 29/12/2026",
+    "03.jpg": "תמונת Gloss Bomb Stix; המוצר הוא Gloss Bomb Universal — 29/12/2026",
+    "04.jpg": "תמונת Gloss Bomb Stix; המוצר הוא Gloss Bomb Universal — 29/12/2026",
+    "05.jpg": "תמונת Gloss Bomb Stix; המוצר הוא Gloss Bomb Universal — 29/12/2026",
+    "06.jpg": "תמונת Gloss Bomb Stix; המוצר הוא Gloss Bomb Universal — 29/12/2026"
+  },
+  "273-fenty-gloss-bomb-heat-universal-lip-luminizer-pl": {
+    "02.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026",
+    "03.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026",
+    "04.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026",
+    "05.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026",
+    "06.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026",
+    "07.jpg": "תמונת Gloss Bomb Heat; המוצר הוא Gloss Bomb Universal — 29/12/2026"
+  },
+  "186-light-wand-pinkgasm": {
+    "01.jpg": "תמונת הגוון Pinkgasm; המוצר הוא Pinkgasm Sunset — 29/12/2026",
+    "02.jpg": "תמונת הגוון Pinkgasm; המוצר הוא Pinkgasm Sunset — 29/12/2026",
+    "03.jpg": "תמונת הגוון Pinkgasm; המוצר הוא Pinkgasm Sunset — 29/12/2026",
+    "04.jpg": "תמונת הגוון Pinkgasm; המוצר הוא Pinkgasm Sunset — 29/12/2026"
+  },
+  "2484-urban-decay-urban-decay-face-bond-luminizer-waterproof-liquid-hi": {
+    "01.jpg": "בקבוק של Space Cowboy — אומת מול לוקפנטסטיק 29/12"
+  },
+  "2483-urban-decay-urban-decay-face-bond-luminizer-waterproof-liquid-hi": {
+    "01.jpg": "בקבוק של PCH — אומת מול לוקפנטסטיק 29/12",
+    "02.jpg": "בקבוק של PCH — אומת מול לוקפנטסטיק 29/12",
+    "05.jpg": "בקבוק בגוון זהוב אחר"
+  },
+  "113-benefit-brow-powmade-2-warm-golden-blonde": {
+    "02.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
+    "03.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
+    "04.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
+    "05.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)"
+  },
+  "112-benefit-brow-powmade-2-5-neutral-blonde": {
+    "02.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
+    "03.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
+    "04.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
+    "05.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)"
+  },
+  "114-benefit-brow-powmade-3-75-warm-medium-brown": {
+    "02.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
+    "03.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
+    "04.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)",
+    "05.jpg": "מוצר אחר — Precisely, My Brow Wax (ממצא F076)"
+  },
+  "116-brow-powmade-neutral-deep-brown": {
+    "02.jpg": "צנצנת בגוון אחר",
+    "03.jpg": "צנצנת בגוון אחר",
+    "04.jpg": "צנצנת בגוון אחר",
+    "05.jpg": "צנצנת בגוון אחר"
+  },
+  "117-brow-powmade-warm-black-brown": {
+    "02.jpg": "צנצנת בגוון אחר",
+    "03.jpg": "צנצנת בגוון אחר",
+    "04.jpg": "צנצנת בגוון אחר",
+    "05.jpg": "צנצנת בגוון אחר"
+  },
+  "437-anastasia-lip-gloss-butterscotch": {
+    "02.jpg": "גוון אחר של הגלוס",
+    "03.jpg": "גוון אחר של הגלוס",
+    "04.jpg": "גוון אחר של הגלוס",
+    "05.jpg": "גוון אחר של הגלוס",
+    "06.jpg": "גוון אחר של הגלוס",
+    "07.jpg": "גוון אחר של הגלוס",
+    "08.jpg": "גוון אחר של הגלוס"
+  },
+  "2368-huda-easy-bake-duo-loose-powder": {
+    "01.jpg": "תמונת קמפיין עם הגוון Cherry Peach, לא Pink Ube"
+  },
+  "2345-huda-fauxfilter-corrector-cherry-blossom": {
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2399-e-l-f-camo-liquid-blush-berry-well": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2417-e-l-f-camo-liquid-blush-bold-faced-lilac": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2416-e-l-f-camo-liquid-blush-cheeky-lychee": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2398-e-l-f-camo-liquid-blush-coral-crush": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2396-e-l-f-camo-liquid-blush-dusty-rose": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2395-e-l-f-camo-liquid-blush-peach-perfect": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2400-e-l-f-camo-liquid-blush-pinky-promise": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2397-e-l-f-camo-liquid-blush-suave-mauve": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "678-e-l-f-camo-liquid-blush-copper-etiquette-0-13-": {
+    "01.jpg": "29/12/2026: כפילות של התמונה הראשית החדשה"
+  },
+  "2409-e-l-f-camo-liquid-bronzer-contour-3-light-clair": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
+    "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2410-e-l-f-camo-liquid-bronzer-contour-4-light-medium": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
+    "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2411-e-l-f-camo-liquid-bronzer-contour-5-medium": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
+    "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2412-e-l-f-camo-liquid-bronzer-contour-6-tan-bronze": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
+    "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2413-e-l-f-camo-liquid-bronzer-contour-8-deep-intense": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
+    "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2414-e-l-f-camo-liquid-bronzer-contour-9-deep-rich-intense": {
+    "01.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
+    "02.png": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2551-kvd-good-apple-full-coverage-concealer-light-109": {
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
+    "02.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2553-kvd-good-apple-full-coverage-concealer-light-114": {
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
+    "02.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2552-kvd-good-apple-full-coverage-concealer-medium-149": {
+    "01.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון",
+    "02.jpg": "29/12/2026: תמונה של גוון אחר, הוחלפה בתמונה הרשמית של הגוון"
+  },
+  "2501-pixi-by-petra-pixi-by-petra-endless-silky-eye-pen-lush-lavender-0-": {
+    "01.jpg": "29/12/2026: זהה ל-00.jpg",
+    "02.jpg": "29/12/2026: תמונה חתוכה"
+  },
+  "1934-vs-st-tropez-7ml": {
+    "01.jpg": "29/12/2026: תמונה של גודל אחר (הבקבוק הגדול)",
+    "02.jpg": "29/12/2026: תמונה של גודל אחר (הבקבוק הגדול)",
+    "03.jpg": "29/12/2026: אותה תמונה לפני הסרת הרקע"
+  },
+  "1038-kiehl-s-calming-mask-calendula-petal-infused-t": {
+    "01.png": "29/12/2026: צנצנת 100 מ\"ל; הנמכר 28 מ\"ל"
+  },
+  "200-ct-airbrush-flawless-setting-spray-30ml": {
+    "01.jpg": "29/12/2026: בקבוק 100 מ\"ל, הכרטיס הוא 34 מ\"ל"
+  },
+  "660-e-l-f-blush-blushing-0-18oz-finish-paraben-fre": {
+    "01.jpg": "29/12/2026: צילום ישן בגוון כהה מהתמונה הרשמית",
+    "02.jpg": "29/12/2026: צילום ישן בגוון כהה מהתמונה הרשמית",
+    "03.jpg": "29/12/2026: צילום ישן בגוון כהה מהתמונה הרשמית",
+    "04.jpg": "29/12/2026: צילום ישן בגוון כהה מהתמונה הרשמית"
+  },
+  "2568-hourglass-ambient-soft-glow-foundation-2-5": {
+    "01.jpg": "29/12/2026: גוון בהיר מהתמונה הרשמית של 2.5"
+  },
+  "978-hourglass-vanish-airbrush-concealer": {
+    "04.jpg": "29/12/2026: תמונה של Sand 1.45",
+    "05.jpg": "29/12/2026: תמונה של Bisque 1.8"
+  },
+  "2495-beautyblender-beautyblender-besties-glitter-blend-cleanse-4-piece-": {
+    "03.jpg": "29/12/2026: אותה תמונה כמו הראשית"
+  },
+  "2467-sephora-favorites-nude-energy-lip-kit": {
+    "02.jpg": "30/12/2026: תמונה שנוצרה בבינה מלאכותית, מציגה מוצרים שאינם בערכה (גלוס פטריק טא במקום באלם)"
+  },
+  "1777-morphe-james-charles-brush-set": {
+    "02.jpg": "30/12/2026: הנרתיק הרחב של הסט הגדול, לא של סט שבע המברשות",
+    "03.jpg": "30/12/2026: בנרתיק מברשות פנים בהירות שאינן בסט"
+  },
+  "94-rose-metals-deluxe-trio": {
+    "05.jpg": "30/12/2026: אותה תמונה מוצגת כראשית בשם 00.jpg"
+  },
+  "2138-urban-decay-all-nighter-double-dose-duo": {
+    "01.jpg": "קופסה אחרת (Seeing Double); אומת מצילום 30/12/2026",
+    "04.jpg": "קופסה אחרת (Metal Mania Double Dose); אומת מצילום 30/12/2026"
+  },
+  "2548-benefit-porefessional-super-setter-setting-spray-120ml": {
+    "01.jpg": "עיצוב אריזה ורוד חדש; אצלנו האריזה הטורקיז (צילום חנות, 30/12/2026).",
+    "02.jpg": "עיצוב אריזה ורוד חדש; אצלנו האריזה הטורקיז (צילום חנות, 30/12/2026)."
+  }
 }
