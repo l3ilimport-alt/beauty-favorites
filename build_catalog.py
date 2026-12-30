@@ -535,7 +535,11 @@ def _strip_trailing_shade(name):
             toks.pop()
         else:
             break
-    return " ".join(toks)
+    out = " ".join(toks)
+    # 30/12/2026 — "(Baby Pink)" נחתך ל-"(Baby": סוגריים שנשארו פתוחים מוסרים כולם
+    if out.count("(") > out.count(")"):
+        out = out[:out.rfind("(")].rstrip(" -–/,·") or out
+    return out
 
 def group_key(p, brand):
     # prefer the (now-clean, consistent) Hebrew name; fall back to raw excel/en
