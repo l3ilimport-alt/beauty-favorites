@@ -8,6 +8,11 @@ Re-run after adding products to knowledge/ or editing catalog_overrides.json.
 """
 import json, glob, os, shutil, re, sys, unicodedata
 
+# 🔢 31/12/2026 (נמרוד): לא מציגים ללקוחות כמה מוצרים יש באתר ולא כמה יחידות נשארו.
+# היוצא מן הכלל: כפתור מגירת הסינון, כשנבחר סינון ("הצגת 38 מוצרים").
+# להחזרה: True, ואז בנייה ופרסום. חל על האתר ועל דף ההזמנה, בעברית ובערבית.
+SHOW_COUNTS = False
+
 # ---- image optimization on copy (keeps the published GitHub Pages site well under the 1GB limit
 #      and makes the catalog load far faster). Downscales to max 720px + recompresses. ----
 IMG_MAXDIM = 720
@@ -667,7 +672,7 @@ ORDER_TEMPLATE = r"""<!DOCTYPE html>
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#3b2b20">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.js" integrity="sha384-BWcjm9OdFth9TbhCxZPdm+gAOUMAzQy9nmTs12ioXdCcbVnJaPMn+fMUoQCLt60R" crossorigin="anonymous"></script>
-<script>window.SUPA=__SUPABASE_CONFIG__;</script>
+<script>window.SUPA=__SUPABASE_CONFIG__;window.SHOW_COUNTS=__SHOW_COUNTS__;</script>
 <!-- 🔍 20/10/2026 — אייקונים בגדלים שגוגל דורשת (כפולות של 48) + favicon.ico בשורש; הישן הוורוד עדיין הוצג בתוצאות החיפוש -->
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
@@ -781,7 +786,7 @@ const I18N_HE={cart_items:'פריטים',cons_rec:'מומלץ לצרכן:',ws_un
   alert_fill:'נא למלא שם מלא וטלפון לפני שליחת ההזמנה',
   err_phone:'מספר טלפון לא תקין — נייד 10 ספרות (05X) או קווי 9 ספרות',
   err_order:'אירעה תקלה ביצירת ההזמנה. נסה שוב.',sending:'שולח…',cart_empty:'העגלה ריקה',
-  max_stock:'יש במלאי רק {n} יחידות מהמוצר הזה',max_stock_1:'יש במלאי רק יחידה אחת מהמוצר הזה'};
+  max_stock:'יש במלאי רק {n} יחידות מהמוצר הזה',max_stock_1:'יש במלאי רק יחידה אחת מהמוצר הזה',max_stock_x:'אין במלאי כמות נוספת מהמוצר הזה'};
 function t(k){return I18N_HE[k]!=null?I18N_HE[k]:k;}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}   // בטוח גם בתוך תכונה (aria-label="…") — ביקורת קודקס F1, 23/10
 function aesc(s){return String(s).replace(/"/g,'&quot;')}
@@ -866,7 +871,7 @@ function render(){
   var list=document.getElementById('list'), rc=document.getElementById('rescount');
   if(SB&&!STOCK_READY){list.innerHTML='<div class="qo-empty">טוען מלאי…</div>';rc.textContent='';return;}
   var rows=visibleVariants();
-  rc.textContent=rows.length+' מוצרים';
+  rc.textContent=window.SHOW_COUNTS?rows.length+' מוצרים':'';
   list.innerHTML=rows.length?rows.map(function(x){return rowHtml(x.g,x.v);}).join(''):'<div class="qo-empty">לא נמצאו מוצרים</div>';
 }
 function updateCard(gid){   // הסל השתנה — רק צד הכמות של השורות משתנה, בלי לצייר הכול מחדש
@@ -951,6 +956,7 @@ def build_order_page(groups, supa_cfg, site_url="", cat_tree=None):
     out = out.replace("/*__GROUPS__*/", _js(slim))
     out = out.replace("/*__CATTREE__*/", _js(cat_tree or []))
     out = out.replace("__SUPABASE_CONFIG__", _js(supa_cfg))
+    out = out.replace("__SHOW_COUNTS__", _js(SHOW_COUNTS))
     out = out.replace("__SITE_URL__", (site_url or "").rstrip("/"))
     return out
 
@@ -1321,6 +1327,7 @@ def main():
     out = out.replace("__OG_IMAGE__", og_image)
     out = out.replace("__SITE_URL__", SITE_URL.rstrip("/"))
     out = out.replace("__SUPABASE_CONFIG__", _js(supa_cfg))
+    out = out.replace("__SHOW_COUNTS__", _js(SHOW_COUNTS))
 
     # רשימת היישובים נצרבת לדף (18 ק"ב דחוסים) כדי שבחירת עיר תהיה מיידית
     # בלי סיבוב רשת. הרחובות דווקא נשלפים לפי דרישה מהמסד — 62,261 רחובות
@@ -1416,7 +1423,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 </script>
 <!-- חיבור Supabase (anon ציבורי). אם לא הוגדר — הקטלוג נופל חזרה למצב וואטסאפ-טקסט בלבד. -->
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.js" integrity="sha384-BWcjm9OdFth9TbhCxZPdm+gAOUMAzQy9nmTs12ioXdCcbVnJaPMn+fMUoQCLt60R" crossorigin="anonymous"></script>
-<script>window.SUPA=__SUPABASE_CONFIG__;</script>
+<script>window.SUPA=__SUPABASE_CONFIG__;window.SHOW_COUNTS=__SHOW_COUNTS__;</script>
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="__OG_IMAGE__">
 <meta name="theme-color" content="#3b2b20">
@@ -2541,7 +2548,7 @@ const I18N={
   err_city:'נא למלא יישוב',err_street:'נא למלא רחוב או כתובת',err_house:'נא למלא מספר בית',
   err_phone:'מספר טלפון לא תקין — נייד 10 ספרות (05X) או קווי 9 ספרות',
   send_order:'שלח הזמנה לאישור (וואטסאפ)',send_hint:'ההזמנה תיפתח ב-WhatsApp עם מספר ההזמנה',
-  pay_now:'שלם עכשיו 💳',sold_out:'אזל',max_stock:'יש במלאי רק {n} יחידות מהמוצר הזה',max_stock_1:'יש במלאי רק יחידה אחת מהמוצר הזה',sending:'שולח…',err_order:'אירעה תקלה ביצירת ההזמנה. נסה שוב.',
+  pay_now:'שלם עכשיו 💳',sold_out:'אזל',max_stock:'יש במלאי רק {n} יחידות מהמוצר הזה',max_stock_1:'יש במלאי רק יחידה אחת מהמוצר הזה',max_stock_x:'אין במלאי כמות נוספת מהמוצר הזה',sending:'שולח…',err_order:'אירעה תקלה ביצירת ההזמנה. נסה שוב.',
   pay_ok:'התשלום התקבל בהצלחה! 🎉 הזמנה מספר {id} אושרה — פרטי אישור נשלחו אליך. תודה שקנית בביוטי פייבוריטס!',
   pay_fail:'התשלום לא הושלם. ההזמנה שלך ({id}) שמורה אצלנו — אפשר לנסות שוב או לפנות אלינו בוואטסאפ 053-4555501.',
   cart_empty:'העגלה ריקה',subtotal:'סכום ביניים',discount:'הנחה',vat:'מע"מ 18%',grand:'סה"כ לתשלום',incl_vat:'המחירים כוללים מע"מ',
@@ -2552,7 +2559,7 @@ const I18N={
   agree_txt:'קראתי ואני מסכים/ה ל<a href="#" onclick="openPolicy(\'terms\');return false">תקנון</a> ול<a href="#" onclick="openPolicy(\'privacy\');return false">מדיניות הפרטיות</a>',
   f_about:'אודות',
   found_in:'נמצא ב:',
-  brands_n:'מותגים', show_n:'הצגת {n} מוצרים', bm_close:'סגירה', filter:'סינון', f_clear:'ניקוי הסינון',
+  brands_n:'מותגים', show_n:'הצגת {n} מוצרים', show_res:'הצגת התוצאות', bm_close:'סגירה', filter:'סינון', f_clear:'ניקוי הסינון',
   fb_lbl:'סינון מומלץ', fd_sort:'מיון', sort_rec:'מומלץ', fd_sub:'תת־קטגוריה', fd_brand:'מותג', fd_price:'מחיר', fd_misc:'עוד', fd_bq:'חיפוש מותג…', fd_more:'עוד {n} מותגים', fd_less:'פחות מותגים',
   cat_sec:'קטגוריות',
   dh_h1a:'כל המוצרים הנחשקים',dh_h1b:'של עולם הביוטי במקום אחד',
@@ -2606,7 +2613,7 @@ const I18N={
   err_city:'يرجى تعبئة البلدة',err_street:'يرجى تعبئة الشارع أو العنوان',err_house:'يرجى تعبئة رقم البيت',
   err_phone:'رقم هاتف غير صالح — جوال 10 أرقام (05X) أو أرضي 9 أرقام',
   send_order:'إرسال الطلب للموافقة (واتساب)',send_hint:'سيُفتح الطلب في WhatsApp مع رقم الطلب',
-  pay_now:'ادفع الآن 💳',sold_out:'نفد',max_stock:'يتوفر في المخزون {n} وحدات فقط من هذا المنتج',max_stock_1:'تتوفر في المخزون وحدة واحدة فقط من هذا المنتج',sending:'جارٍ الإرسال…',err_order:'حدث خطأ في إنشاء الطلب. حاول مرة أخرى.',
+  pay_now:'ادفع الآن 💳',sold_out:'نفد',max_stock:'يتوفر في المخزون {n} وحدات فقط من هذا المنتج',max_stock_1:'تتوفر في المخزون وحدة واحدة فقط من هذا المنتج',max_stock_x:'لا تتوفر كمية إضافية من هذا المنتج في المخزون',sending:'جارٍ الإرسال…',err_order:'حدث خطأ في إنشاء الطلب. حاول مرة أخرى.',
   pay_ok:'تم استلام الدفع بنجاح! 🎉 تم تأكيد الطلب رقم {id} — تم إرسال تفاصيل التأكيد إليك. شكراً لتسوقك في بيوتي فيفوريتس!',
   pay_fail:'لم تكتمل عملية الدفع. طلبك ({id}) محفوظ لدينا — يمكنك المحاولة مرة أخرى أو التواصل معنا عبر واتساب 053-4555501.',
   cart_empty:'السلة فارغة',subtotal:'المجموع الفرعي',discount:'خصم',vat:'ضريبة 18%',grand:'الإجمالي للدفع',incl_vat:'الأسعار تشمل الضريبة',
@@ -2617,7 +2624,7 @@ const I18N={
   agree_txt:'قرأت وأوافق على <a href="#" onclick="openPolicy(\'terms\');return false">شروط الاستخدام</a> و<a href="#" onclick="openPolicy(\'privacy\');return false">سياسة الخصوصية</a>',
   f_about:'حول المتجر',
   found_in:'موجود في:',
-  brands_n:'علامات تجارية', show_n:'عرض {n} منتجات', bm_close:'إغلاق', filter:'تصفية', f_clear:'مسح التصفية',
+  brands_n:'علامات تجارية', show_n:'عرض {n} منتجات', show_res:'عرض النتائج', bm_close:'إغلاق', filter:'تصفية', f_clear:'مسح التصفية',
   fb_lbl:'تصفية موصى بها', fd_sort:'الترتيب', sort_rec:'موصى به', fd_sub:'الفئة الفرعية', fd_brand:'الماركة', fd_price:'السعر', fd_misc:'المزيد', fd_bq:'ابحث عن ماركة…', fd_more:'{n} ماركات أخرى', fd_less:'عرض أقل',
   cat_sec:'الفئات',
   dh_h1a:'كل المنتجات المرغوبة',dh_h1b:'من عالم الجمال في مكان واحد',
@@ -3182,9 +3189,9 @@ function renderBrandGrid(){
   let brands=brandsInStock();
   if(q)brands=brands.filter(b=>normText(b).includes(q)||expandSearch(b).includes(q));
   const total=brandsInStock().length;
-  const allCard=(!q)?`<div class="bcard allb ${BSEL.size===0?'on':''}" data-b="__all__"><span class="bwm">${t('all_brands')}</span><span class="bcount">${total}</span></div>`:'';
+  const allCard=(!q)?`<div class="bcard allb ${BSEL.size===0?'on':''}" data-b="__all__"><span class="bwm">${t('all_brands')}</span>${window.SHOW_COUNTS?`<span class="bcount">${total}</span>`:''}</div>`:'';
   grid.innerHTML=allCard+brands.map(b=>{
-    return `<div class="bcard ${BSEL.has(b)?'on':''}" data-b="${aesc(b)}">${brandVisual(b)}<span class="bname">${esc(b)}</span><span class="bcount">${brandCount(b)}</span></div>`;}).join('');
+    return `<div class="bcard ${BSEL.has(b)?'on':''}" data-b="${aesc(b)}">${brandVisual(b)}<span class="bname">${esc(b)}</span>${window.SHOW_COUNTS?`<span class="bcount">${brandCount(b)}</span>`:''}</div>`;}).join('');
   if(!brands.length)grid.innerHTML='<div class="bempty">'+t('empty')+'</div>';
   grid.onclick=e=>{const c=e.target.closest('[data-b]');if(!c)return;pickBrand(c.dataset.b);};
 }
@@ -3194,8 +3201,13 @@ function pickBrand(b){
   buildNav();render();renderBrandGrid();updateBrandDone();
 }
 // כפתור "הצגת N מוצרים" בתחתית החלון — הלקוחה רואה כמה יוצא לפני שהיא סוגרת
+// 31/12 (נמרוד): מספר התוצאות מוצג רק על כפתור המגירה, ורק כשיש סינון — בלי סינון הוא היה מגלה כמה מוצרים יש באתר.
+function showLbl(inDrawer){
+  if(!VIS.length&&!window.SHOW_COUNTS)return t('empty');
+  const narrowed=inDrawer&&activeFilterList().some(f=>f.k!=='stock');   // "במלאי בלבד" לבדו = כמעט כל האתר
+  return (window.SHOW_COUNTS||narrowed)?t('show_n').replace('{n}',VIS.length.toLocaleString()):t('show_res');}
 function updateBrandDone(){const b=document.getElementById('brandDone');if(!b)return;
-  b.textContent=BSEL.size?(t('show_n').replace('{n}',VIS.length.toLocaleString())):t('bm_close');}
+  b.textContent=BSEL.size?(showLbl()):t('bm_close');}
 
 // 🎛️ המקטעים שיש בהם מה לבחור — **רק בתוך קבוצה** (נוזלי של סומק ונוזלי של מייקאפ
 //    אינם אותו דבר), וה"סוג" רק בתוך תת-קטגוריה. ערך יחיד שמשותף לכל המוצרים — מוסתר.
@@ -3250,7 +3262,7 @@ function toggleAttr(k,v){
 }
 function clearAttrs(){for(const k in FSEL)delete FSEL[k];render();renderFilterBody();updateFilterDone();updateFilterBtn();}
 function updateFilterDone(){const b=document.getElementById('filterDone');if(!b)return;
-  b.textContent=fselCount()?(t('show_n').replace('{n}',VIS.length.toLocaleString())):t('bm_close');}
+  b.textContent=fselCount()?(showLbl()):t('bm_close');}
 
 // ===== כפתור וואטסאפ צף: חלון עם שדה הודעה שהלקוח ממלא ואז שולח =====
 function toggleWaChat(){const c=document.getElementById('waChat');if(!c)return;
@@ -3325,7 +3337,7 @@ function dsec(key,title,sel,inner,openDef){
   return '<details class="fdsec" data-sec="'+key+'"'+(open?' open':'')+'><summary><span>'+esc(title)+'</span>'
     +(sel?'<span class="sel">'+esc(sel)+'</span>':'')+'<span class="chev">▼</span></summary><div class="fdlist">'+inner+'</div></details>';
 }
-function dopt(cls,on,label,n,data){return '<div class="fdopt '+cls+(on?' on':'')+'" '+data+'><span class="box">'+(on?'✓':'')+'</span><span>'+esc(label)+'</span>'+(n!=null?'<span class="n">'+n+'</span>':'')+'</div>';}
+function dopt(cls,on,label,n,data){return '<div class="fdopt '+cls+(on?' on':'')+'" '+data+'><span class="box">'+(on?'✓':'')+'</span><span>'+esc(label)+'</span>'+(n!=null&&window.SHOW_COUNTS?'<span class="n">'+n+'</span>':'')+'</div>';}
 function renderDrawer(){
   const el=document.getElementById('fdBody');if(!el)return;
   const had=document.activeElement&&document.activeElement.id==='fdBrandQ';
@@ -3391,7 +3403,7 @@ function renderDrawer(){
     h+=dsec('misc',t('fd_misc'),'',inner,true);
   }
   el.innerHTML=h;
-  const show=document.getElementById('fdShow');if(show)show.textContent=t('show_n').replace('{n}',VIS.length.toLocaleString());
+  const show=document.getElementById('fdShow');if(show)show.textContent=showLbl(true);
   const clr=document.getElementById('fdClear');if(clr)clr.style.visibility=chipList().length?'':'hidden';
   const fq=document.getElementById('fdQ'),pq=document.getElementById('q');
   if(fq&&pq&&document.activeElement!==fq&&fq.value!==pq.value)fq.value=pq.value;
@@ -3596,7 +3608,7 @@ function priceHtml(v,cls){
   return `<div class="pricewrap"><div class="price ${was?'sale':(cls||'')}">₪${p}${was}</div>${sub}</div>`;
 }
 function lowStockHtml(v){   // דחיפות מלאי חיה: "נותרו רק X!" כשהמלאי 1–3
-  if(!STOCK_READY)return '';
+  if(!STOCK_READY||!window.SHOW_COUNTS)return '';
   var n=STOCK[nbc(v&&v.barcode)];
   return (n>0&&n<=3)?`<span class="lowstock">🔥 ${t('left_only').replace('{n}',n)}</span>`:'';
 }
@@ -3630,7 +3642,7 @@ function cardHtml(g){
         <div class="brand">${esc(g.brand)}${g.ben?`<span class="brand-en">${esc(g.ben)}</span>`:''}</div>
         <div class="nm">${esc(g.name_he)}</div>
         ${(v.en||g.name_en)?`<div class="nm-en">${esc(v.en||g.name_en)}</div>`:''}
-        ${g.variants.length>1?`<span class="nsh">${g.variants.length} ${t('shades')}${(STOCK_READY&&nInStock>0)?` · <b class="instk">${nInStock} ${t('in_stock_short')}</b>`:''}</span>`:(v.size?`<div class="meta"><span class="tag">${esc(v.size)}</span></div>`:'')}
+        ${g.variants.length>1?`<span class="nsh">${g.variants.length} ${t('shades')}${(window.SHOW_COUNTS&&STOCK_READY&&nInStock>0)?` · <b class="instk">${nInStock} ${t('in_stock_short')}</b>`:''}</span>`:(v.size?`<div class="meta"><span class="tag">${esc(v.size)}</span></div>`:'')}
         ${shades}
         ${lowStockHtml(v)}
         <div class="foot">
@@ -3693,7 +3705,7 @@ let VIS=[], shown=0; const PAGE=60;
 function render(){
   VIS=visible(); shown=0;
   const grid=document.getElementById('grid');
-  const cnt=document.getElementById('rescount'); if(cnt)cnt.textContent=VIS.length.toLocaleString()+' '+t('items');
+  const cnt=document.getElementById('rescount'); if(cnt)cnt.textContent=window.SHOW_COUNTS?VIS.length.toLocaleString()+' '+t('items'):'';
   renderActiveFilters();
   buildCatHead();
   renderFbar();renderDrawer();
@@ -3847,7 +3859,7 @@ const CART={};
 // 23/10 (קודקס סבב 2): כמות בסל ≤ מלאי. השרת אוכף רק באישור ההזמנה, כך שהזמנה מעל המלאי
 // נוצרה ואז לא ניתן היה לאשר אותה. לפני שהמלאי נטען — אין תקרה (השרת עדיין שומר).
 function stockCap(v){if(!STOCK_READY)return Infinity;var n=STOCK[nbc(v&&v.barcode)];return n>0?n:0;}
-function capMsg(n){alert(n===1?t('max_stock_1'):t('max_stock').replace('{n}',n));}   // "יחידה אחת" ולא "1 יחידות"
+function capMsg(n){alert(!window.SHOW_COUNTS?t('max_stock_x'):n===1?t('max_stock_1'):t('max_stock').replace('{n}',n));}   // "יחידה אחת" ולא "1 יחידות"
 function cartChange(vid,delta){
   const m=VMAP[vid];if(!m)return;
   if(delta>0&&isSold(m.v))return;

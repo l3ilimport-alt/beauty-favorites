@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex,nofollow">
 <meta name="theme-color" content="#3b2b20">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.3/dist/umd/supabase.js" integrity="sha384-BWcjm9OdFth9TbhCxZPdm+gAOUMAzQy9nmTs12ioXdCcbVnJaPMn+fMUoQCLt60R" crossorigin="anonymous"></script>
-<script>window.SUPA={"url": "https://ieifiducsmiabncwwmiz.supabase.co", "anon": "sb_publishable_vvhhk186MODu13GS60Uc0g_PW1HfgQy"};</script>
+<script>window.SUPA={"url": "https://ieifiducsmiabncwwmiz.supabase.co", "anon": "sb_publishable_vvhhk186MODu13GS60Uc0g_PW1HfgQy"};window.SHOW_COUNTS=false;</script>
 <!-- 🔍 20/10/2026 — אייקונים בגדלים שגוגל דורשת (כפולות של 48) + favicon.ico בשורש; הישן הוורוד עדיין הוצג בתוצאות החיפוש -->
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
@@ -840,7 +840,7 @@ const I18N_HE={cart_items:'פריטים',cons_rec:'מומלץ לצרכן:',ws_un
   alert_fill:'נא למלא שם מלא וטלפון לפני שליחת ההזמנה',
   err_phone:'מספר טלפון לא תקין — נייד 10 ספרות (05X) או קווי 9 ספרות',
   err_order:'אירעה תקלה ביצירת ההזמנה. נסה שוב.',sending:'שולח…',cart_empty:'העגלה ריקה',
-  max_stock:'יש במלאי רק {n} יחידות מהמוצר הזה',max_stock_1:'יש במלאי רק יחידה אחת מהמוצר הזה'};
+  max_stock:'יש במלאי רק {n} יחידות מהמוצר הזה',max_stock_1:'יש במלאי רק יחידה אחת מהמוצר הזה',max_stock_x:'אין במלאי כמות נוספת מהמוצר הזה'};
 function t(k){return I18N_HE[k]!=null?I18N_HE[k]:k;}
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;')}   // בטוח גם בתוך תכונה (aria-label="…") — ביקורת קודקס F1, 23/10
 function aesc(s){return String(s).replace(/"/g,'&quot;')}
@@ -869,7 +869,7 @@ const CART={};
 // 23/10 (קודקס סבב 2): כמות בסל ≤ מלאי. השרת אוכף רק באישור ההזמנה, כך שהזמנה מעל המלאי
 // נוצרה ואז לא ניתן היה לאשר אותה. לפני שהמלאי נטען — אין תקרה (השרת עדיין שומר).
 function stockCap(v){if(!STOCK_READY)return Infinity;var n=STOCK[nbc(v&&v.barcode)];return n>0?n:0;}
-function capMsg(n){alert(n===1?t('max_stock_1'):t('max_stock').replace('{n}',n));}   // "יחידה אחת" ולא "1 יחידות"
+function capMsg(n){alert(!window.SHOW_COUNTS?t('max_stock_x'):n===1?t('max_stock_1'):t('max_stock').replace('{n}',n));}   // "יחידה אחת" ולא "1 יחידות"
 function cartChange(vid,delta){
   const m=VMAP[vid];if(!m)return;
   if(delta>0&&isSold(m.v))return;
@@ -1267,7 +1267,7 @@ function render(){
   var list=document.getElementById('list'), rc=document.getElementById('rescount');
   if(SB&&!STOCK_READY){list.innerHTML='<div class="qo-empty">טוען מלאי…</div>';rc.textContent='';return;}
   var rows=visibleVariants();
-  rc.textContent=rows.length+' מוצרים';
+  rc.textContent=window.SHOW_COUNTS?rows.length+' מוצרים':'';
   list.innerHTML=rows.length?rows.map(function(x){return rowHtml(x.g,x.v);}).join(''):'<div class="qo-empty">לא נמצאו מוצרים</div>';
 }
 function updateCard(gid){   // הסל השתנה — רק צד הכמות של השורות משתנה, בלי לצייר הכול מחדש

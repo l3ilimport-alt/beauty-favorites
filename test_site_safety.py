@@ -277,6 +277,84 @@ class WholesalePaging(unittest.TestCase):
             self.assertEqual(r['n'], 0)
 
 
+COUNTS_JS = r"""
+const fs=require('fs'); const {JSDOM}=require(process.argv[2]); const html=fs.readFileSync(process.argv[1],'utf8');
+const lang=process.argv[3], isOrder=process.argv[4]==='order', alerts=[];
+const q={select(){return q;},range(){return q;},eq(){return q;},order(){return q;},limit(){return q;},then(r){return new Promise(()=>{});}};
+const dom=new JSDOM(html,{runScripts:'dangerously',url:'https://beautyfavorites.co.il/',pretendToBeVisual:true,beforeParse(w){
+  w.localStorage.setItem('sf_lang',lang); w.scrollTo=()=>{}; w.alert=m=>alerts.push(m);
+  w.matchMedia=()=>({matches:false,addListener(){},removeListener(){},addEventListener(){},removeEventListener(){}});
+  w.IntersectionObserver=class{observe(){}unobserve(){}disconnect(){}};
+  w.supabase={createClient:()=>({from:()=>q,rpc:()=>q,functions:{invoke:()=>q}})};}});
+const w=dom.window,d=w.document,E=s=>w.eval(s), out={flag:w.SHOW_COUNTS};
+E(`GROUPS.forEach(g=>g.variants.forEach(v=>{const n=nbc(v.barcode);STOCK[n]=2;PRICE_CONS[n]=100;}));STOCK_READY=true;`);
+const NAMES=E('GROUPS.flatMap(g=>[g.name_he].concat(g.variants.flatMap(v=>[v.size||"",v.shade||""])))').filter(n=>/\d/.test(n));
+const txt=e=>e?e.textContent.trim():'';
+function snap(){ const r={}; alerts.length=0;
+  E('render()'); r.top=txt(d.getElementById('rescount'));
+  const v=E('GROUPS[0].variants[0].id');
+  E(`for(const k in CART)delete CART[k];for(let i=0;i<3;i++)cartChange(${JSON.stringify(v)},1)`); r.cap=alerts.join('|'); r.qty=E(`CART[${JSON.stringify(v)}].qty`);
+  E(`cartSetQty(${JSON.stringify(v)},9)`); r.cap2=alerts[alerts.length-1];
+  if(!isOrder){
+    r.cards=d.querySelectorAll('#grid .card').length; r.low=d.querySelectorAll('#grid .lowstock').length;
+    E('openPd(0)'); r.pdOpen=[...d.querySelectorAll('.pd')].some(e=>e.textContent.length>50); r.pdLow=d.querySelectorAll('.pd .lowstock').length;
+    E('renderDrawer()'); r.opts=d.querySelectorAll('#fdBody .fdopt').length; r.optN=d.querySelectorAll('#fdBody .fdopt .n').length; r.show=txt(d.getElementById('fdShow'));
+    E('BSEL.add(brandsInStock()[0]);render();renderBrandGrid();updateBrandDone()'); r.brands=d.querySelectorAll('#brandGrid .bcard').length; r.bcount=d.querySelectorAll('#brandGrid .bcount').length; r.done=txt(d.getElementById('brandDone'));
+    r.fShow=txt(d.getElementById('fdShow')); r.fN=E('VIS.length.toLocaleString()'); r.fTop=txt(d.getElementById('rescount'));
+    E('BSEL.clear();inStockOnly=true;render()'); r.stockOnly=txt(d.getElementById('fdShow')); E('inStockOnly=false');
+    E('BSEL.clear();render();updateFilterDone()');
+    E('VIS=[];renderDrawer()'); r.zero=txt(d.getElementById('fdShow')); E('render()');
+  }
+  // כל הטקסט הנראה, בלי תסריטים: אף ביטוי של כמות
+  const c=d.body.cloneNode(true); c.querySelectorAll('script,style,template').forEach(e=>e.remove());
+  r.phr=[]; const tw=d.createTreeWalker(c,4); while(tw.nextNode()){const x=tw.currentNode.textContent.trim();   // כל קטע טקסט לבדו — מחיר ליד כותרת אינו כמות
+    if(/\{n\}|(הצגת|עוד|عرض|بقي) ?[NX]\b|נותרו רק|\d[\d,]*\s*(מוצרים|יחידות|במלאי)|הצגת \d|بقي \d|عرض \d|\d[\d,]*\s*(منتج|وحدات|متوفر)/.test(x))r.phr.push(x);}
+  r.phr=r.phr.filter(x=>!NAMES.some(n=>x.includes(n)));   // שם או תכולה כמו "ערכה של 5 מוצרים" הוא תוכן, לא מונה
+  r.instk=c.querySelectorAll('.instk').length;
+  return r;}
+w.SHOW_COUNTS=false; out.off=snap(); w.SHOW_COUNTS=true; out.on=snap();
+console.log(JSON.stringify(out)); process.exit(0);
+"""
+
+
+class CountsHidden(unittest.TestCase):
+    """31/12/2026 (נמרוד): לא מציגים כמה מוצרים יש ולא כמה יחידות נשארו. המתג: SHOW_COUNTS ב-build_catalog.py."""
+    def run_js(self, page, lang, kind):
+        r = subprocess.run(['node', '-e', COUNTS_JS, page, JSDOM, lang, kind], capture_output=True, text=True, timeout=120)
+        self.assertEqual(r.returncode, 0, r.stderr[-800:])
+        return json.loads(r.stdout.strip().splitlines()[-1])
+
+    def test_page_flag_matches_build(self):
+        src = open(os.path.join(HERE, 'build_catalog.py'), encoding='utf-8').read()
+        want = 'true' if '\nSHOW_COUNTS = True' in src else 'false'
+        for page in (PAGE, ORDER):
+            html = open(page, encoding='utf-8').read()
+            self.assertEqual(html.count('window.SHOW_COUNTS=%s;' % want), 1, page)
+
+    def test_site_hides_and_can_restore(self):
+        for lang in ('he', 'ar'):
+            with self.subTest(lang=lang):
+                r = self.run_js(PAGE, lang, 'site'); off, on = r['off'], r['on']
+                self.assertGreater(off['cards'], 10); self.assertGreater(off['opts'], 10); self.assertGreater(off['brands'], 10)
+                self.assertTrue(off['pdOpen'])
+                self.assertEqual((off['top'], off['low'], off['pdLow'], off['optN'], off['bcount'], off['instk'], off['phr']), ('', 0, 0, 0, 0, 0, []))
+                for k in ('show', 'done', 'zero', 'cap', 'cap2', 'stockOnly'):
+                    self.assertTrue(off[k], k); self.assertNotRegex(off[k], r'\d|max_|show_', k)
+                self.assertNotEqual(off['zero'], off['show'])
+                # רק כשנבחר סינון — מספר התוצאות האמיתי, ורק על כפתור המגירה
+                self.assertRegex(off['fShow'], r'(^|\D)%s(\D|$)' % off['fN']); self.assertNotEqual(off['fN'], '0'); self.assertEqual(off['fTop'], '')
+                self.assertEqual(off['qty'], 2)      # תקרת המלאי עצמה נשארת
+                self.assertRegex(on['top'], r'\d'); self.assertRegex(on['show'], r'\d'); self.assertRegex(on['cap'], r'\d')
+                for k in ('low', 'pdLow', 'optN', 'bcount', 'instk'):
+                    self.assertGreater(on[k], 0, k)
+
+    def test_order_page_hides_and_can_restore(self):
+        r = self.run_js(ORDER, 'he', 'order'); off, on = r['off'], r['on']
+        self.assertEqual((off['top'], off['phr'], off['qty']), ('', [], 2))
+        self.assertTrue(off['cap']); self.assertNotRegex(off['cap'] + off['cap2'], r'\d|max_')
+        self.assertRegex(on['top'], r'\d'); self.assertRegex(on['cap'], r'\d')
+
+
 if __name__ == '__main__':
     print('נבדק:', PAGE)
     unittest.main(argv=[sys.argv[0]] + [a for a in sys.argv[1:] if not a.endswith('.html')], verbosity=1)
