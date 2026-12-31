@@ -4375,10 +4375,16 @@ async function loadStock(){
 async function loadWholesalePrices(code){   // מחירי סיטונאי — רק מהשרת, תמורת קוד תקף
   if(!SB||!code)return false;
   try{
-    const {data,error}=await SB.rpc('wholesale_prices',{p_code:code});
-    if(error)throw error;
-    if(!data||!data.length)return false;
-    data.forEach(r=>{const n=nbc(r.barcode);if(n&&r.price_x3!=null)PRICE_WS[n]=Number(r.price_x3);});
+    const page=1000, rows=[]; let from=0;   // 31/12/2026 — תקרת 1000 השורות חלה גם על פונקציה: מעל אלף מוצרים השאר הוצגו בלי מחיר. סדר קבוע — כדי שהמנות לא יחפפו
+    for(;;){
+      const {data,error}=await SB.rpc('wholesale_prices',{p_code:code}).order('barcode').range(from,from+page-1);
+      if(error)throw error;
+      rows.push(...(data||[]));
+      if(!data||data.length<page)break;
+      from+=page;
+    }
+    if(!rows.length)return false;   // קוד לא תקף → אפס שורות
+    rows.forEach(r=>{const n=nbc(r.barcode);if(n&&r.price_x3!=null)PRICE_WS[n]=Number(r.price_x3);});   // רק אחרי שהכול הגיע — לא רשימה חלקית
     return true;
   }catch(e){console.warn('שליפת מחירי סיטונאי נכשלה:',e);return false;}
 }

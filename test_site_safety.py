@@ -223,6 +223,60 @@ class BuildFailsLoud(unittest.TestCase):
         self.assertEqual(self.bc.fetch_db_content(), {})
 
 
+# 31/12/2026 — ממשק המסד חותך כל תשובה ל-1,000 שורות. wholesale_prices החזירה 1,074, ו-74 מוצרים
+# הוצגו לסיטונאי בלי מחיר ובלי אפשרות הזמנה. השרת המדומה חותך כמו האמיתי, ומערבב את הסדר כשלא ביקשו סדר קבוע.
+WS_JS = r"""
+const fs=require('fs'); const html=fs.readFileSync(process.argv[1],'utf8');
+const pick=(re,n)=>{const m=html.match(re);if(!m)throw new Error('missing '+n);return m[0];};
+const src=pick(/function nbc\(x\)\{.*?\n/,'nbc')+pick(/async function loadWholesalePrices\(code\)\{[\s\S]*?\n\}\n/,'loadWholesalePrices');
+const total=+process.argv[2], failAt=+process.argv[3], CAP=1000;
+const ROWS=Array.from({length:total},(_,i)=>({barcode:String(880000000000+i),price_x3:i+1}));
+let calls=0;
+const SB={rpc(fn,args){let from=0,to=Infinity,ord=null;
+  const q={order(c){ord=c;return q;},range(a,b){from=a;to=b;return q;},
+    then(ok,bad){calls++;const n=calls;
+      if(calls>20)return Promise.reject(new Error('endless')).then(ok,bad);
+      if(failAt===n)return Promise.resolve({data:null,error:{message:'net'}}).then(ok,bad);
+      let rows=args.p_code==='GOOD'?ROWS.slice():[];
+      if(ord!=='barcode'){const k=(n*337)%(rows.length||1);rows=rows.slice(k).concat(rows.slice(0,k));}
+      return Promise.resolve({data:rows.slice(from,Math.min(to+1,from+CAP)),error:null}).then(ok,bad);}};
+  return q;}};
+const PRICE_WS={}; const console2={warn(){}};
+const f=new Function('SB','PRICE_WS','console',src+';return loadWholesalePrices;')(SB,PRICE_WS,console2);
+(async()=>{const ok=await f(process.argv[4]);
+  const right=ROWS.filter(r=>PRICE_WS[r.barcode]===r.price_x3).length;
+  console.log(JSON.stringify({ok,right,n:Object.keys(PRICE_WS).length,calls}));})();
+"""
+
+
+class WholesalePaging(unittest.TestCase):
+    def run_js(self, page, total, code='GOOD', fail_at=0):
+        r = subprocess.run(['node', '-e', WS_JS, page, str(total), str(fail_at), code],
+                           capture_output=True, text=True, timeout=60)
+        self.assertEqual(r.returncode, 0, r.stderr[-800:])
+        return json.loads(r.stdout)
+
+    def test_all_prices_beyond_1000(self):
+        for page in (PAGE, ORDER):
+            for total in (1, 999, 1000, 1001, 1074, 2000, 2345):
+                with self.subTest(page=os.path.basename(page), total=total):
+                    r = self.run_js(page, total)
+                    self.assertIs(r['ok'], True)
+                    self.assertEqual((r['right'], r['n']), (total, total))
+
+    def test_wrong_code_is_rejected(self):
+        for page in (PAGE, ORDER):
+            r = self.run_js(page, 1074, code='BAD')
+            self.assertIs(r['ok'], False)
+            self.assertEqual((r['n'], r['calls']), (0, 1))
+
+    def test_failure_midway_is_not_partial_success(self):
+        for page in (PAGE, ORDER):
+            r = self.run_js(page, 1074, fail_at=2)
+            self.assertIs(r['ok'], False)
+            self.assertEqual(r['n'], 0)
+
+
 if __name__ == '__main__':
     print('נבדק:', PAGE)
     unittest.main(argv=[sys.argv[0]] + [a for a in sys.argv[1:] if not a.endswith('.html')], verbosity=1)
